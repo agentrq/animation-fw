@@ -1,0 +1,23 @@
+{
+  "captions": {
+    "Agent R Q": "AgentRQ",
+    "code changed": "code_changed",
+    "feature released": "feature_released",
+    "blog published": "blog_published",
+    "release scout": "release-scout"
+  },
+  "lines": [
+    { "id": "hook", "min": 7, "text": "You shipped gift cards on Tuesday. By Friday, nobody knows. The post and the thread are still on your someday list." },
+    { "id": "promise", "min": 6, "text": "So let agents announce it. Every push becomes an event, and agents take it from there." },
+    { "id": "sup-ask", "min": 7, "text": "Tell the supervisor the job once, in plain words. Check every push to main. If it is a feature, write the post and the thread." },
+    { "id": "sup-card", "min": 6, "text": "It builds three workspaces, three events and a trigger on each. Then it reports back on a card." },
+    { "id": "gh-route", "min": 5, "text": "Your one step: connect GitHub. Route push to code changed, and create it." },
+    { "id": "scout-skip", "min": 7, "text": "The first push is a Stripe bump and a cart fix. Release scout says it is not a feature, and the chain stops." },
+    { "id": "scout-yes", "min": 6, "text": "The next push ships gift cards. This time it is a yes, and feature released fires." },
+    { "id": "blog-task", "min": 7, "text": "The blog agent drafts the post and pushes it. Once the page is live, blog published hands off to social." },
+    { "id": "x-thread", "min": 5, "text": "Social writes a four post thread first." },
+    { "id": "x-ask", "min": 6, "text": "Then it asks before it posts. Nothing goes out until you click Allow Once." },
+    { "id": "x-done", "min": 4, "text": "Four of four, posted." },
+    { "id": "cta", "min": 8, "text": "You explain it once, and every feature gets told. What would you hang on your next push? Tell us in the comments, and try it at Agent R Q dot com." }
+  ]
+}
