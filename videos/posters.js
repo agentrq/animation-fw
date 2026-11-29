@@ -45,6 +45,7 @@ export const POSTERS = [
   { slug: 'agent-cards', kicker: 'AGENT CARDS / A2UI', headline: ['Agents answer', 'with cards.'], sub: 'Charts, buttons, forms, live.', shot: 'live-running', crop: [673, 209, 718, 437], chip: 'one card, updated live', mascots: ['claude', 'codex', 'agy'] },
   { slug: 'task-manager', kicker: 'AGENT TASK BOARD', headline: ['A board built', 'for agents.'], sub: 'What it needs, and why.', shot: 'midturn', crop: [470, 285, 940, 230], chip: 'pushed to it, mid-task', mascots: ['claude', 'codex', 'agy', 'hermes'] },
   { slug: 'run-anywhere', kicker: 'MACHINES', headline: ['Run agents', 'anywhere.'], sub: 'Your machines, started from the browser.', shot: 'term-4', crop: [60, 30, 760, 260], chip: 'Claude Code, live in a tab', mascots: ['claude', 'codex', 'agy', 'hermes'] },
+  { slug: 'feature-release-events', kicker: 'EVENT-DRIVEN AGENTS', headline: ['Ship it.', 'Agents say so.'], sub: 'A blog post and an X thread, every feature.', shot: 'x-ask', crop: [650, 300, 740, 300], chip: 'you approve every post', mascots: ['claude', 'codex', 'hermes'] },
 ];
 
 // The crop, at the shots' own 3x, as a data URI.

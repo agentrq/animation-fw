@@ -1,0 +1,236 @@
+{
+ "shots": {
+  "sup-ask": {
+   "file": "sup-ask.webp",
+   "route": "/workspaces/0moi0sMW2mz/tasks/new",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "title": [367, 232.3, 908, 19.5],
+    "body": [329, 258, 1022, 160],
+    "submit": [1303, 427, 36, 36],
+    "form": [328, 218, 1024, 254]
+   }
+  },
+  "sup-reply": {
+   "file": "sup-reply.webp",
+   "route": "/workspaces/0moi0sMW2mz/tasks/0moi3CHiBUb",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "title": [689, 111.8, 253.5, 22.5],
+    "plan": [673, 216, 718, 42.9],
+    "card": [673, 316.9, 718, 263.1],
+    "yours": [690, 520.1, 684, 42.9],
+    "sidebar": [0, 0, 256, 810]
+   }
+  },
+  "events": {
+   "file": "events.webp",
+   "route": "/events",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "code": [289, 307.5, 1102, 64],
+    "feature": [289, 235.5, 1102, 64],
+    "blogp": [289, 163.5, 1102, 64],
+    "list": [256, 0, 1184, 810]
+   }
+  },
+  "ev-code-trigger": {
+   "file": "ev-code-trigger.webp",
+   "route": "/events/0moiCN1bgBh",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "ws": [118, 397.5, 614, 41],
+    "body": [119, 569, 1250, 156.5],
+    "emit": [800, 775, 570, 16]
+   }
+  },
+  "ev-feature": {
+   "file": "ev-feature.webp",
+   "route": "/events/0moiCN4RfUL",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "trigger": [97, 292, 1294, 92],
+    "emits": [205, 351, 147, 20],
+    "name": [198.8, 45, 220.8, 27]
+   }
+  },
+  "hooks-empty": {
+   "file": "hooks-empty.webp",
+   "route": "/events/hooks",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "add": [1226, 41, 165, 32],
+    "empty": [289, 163.5, 1102, 186],
+    "emptyNew": [757.5, 268.5, 165, 32]
+   }
+  },
+  "hook-form": {
+   "file": "hook-form.webp",
+   "route": "/events/hooks/new",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "name": [122, 176.5, 1244, 42],
+    "hook": [122, 287, 409.3, 80],
+    "secret": [122, 498.5, 403.2, 42],
+    "branches": [122, 605, 602, 42],
+    "push": [764, 872.5, 602, 53],
+    "routes": [764, 391, 602, 534.5],
+    "submit": [1177.1, 962.5, 192.9, 38]
+   }
+  },
+  "hook-route": {
+   "file": "hook-route.webp",
+   "route": "/events/hooks/new",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "push": [764, 595.5, 602, 53],
+    "routes": [764, 114, 602, 534.5],
+    "submit": [1177.1, 685.5, 192.9, 38],
+    "branches": [122, 328, 602, 42]
+   }
+  },
+  "hook-url": {
+   "file": "hook-url.webp",
+   "route": "/events/hooks/0moiHvk19cr",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "url": [114, 174, 994, 38],
+    "copy": [1116, 174, 106.8, 38],
+    "once": [114, 220, 1260, 34],
+    "routes": [752, 304, 622, 70.5],
+    "inputs": [114, 304, 622, 70.5]
+   }
+  },
+  "scout-skip": {
+   "file": "scout-skip.webp",
+   "route": "/workspaces/0moi3Ur1DKn/tasks/0moiISWP4wn",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "title": [689, 111.8, 253.5, 22.5],
+    "payload": [663, 148, 738, 16.5],
+    "reply": [673, 250.5, 718, 42.9],
+    "status": [58, 597, 62, 16]
+   }
+  },
+  "board-scout": {
+   "file": "board-scout.webp",
+   "route": "/kanban",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "toast": [1012, 668, 408, 122],
+    "card": [297, 148, 250.5, 64.9]
+   }
+  },
+  "scout-yes": {
+   "file": "scout-yes.webp",
+   "route": "/workspaces/0moi3Ur1DKn/tasks/0moiJb3RIqj",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "title": [689, 111.8, 253.5, 22.5],
+    "payload": [663, 148, 738, 16.5],
+    "reply": [673, 250.5, 718, 42.9],
+    "commits": [663, 148, 738, 16.5]
+   }
+  },
+  "ev-feature-tasks": {
+   "file": "ev-feature-tasks.webp",
+   "route": "/events/0moiCN4RfUL",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "trigger": [97, 292, 1294, 92],
+    "task": [97, 474, 1294, 64.5],
+    "emits": [205, 351, 147, 20]
+   }
+  },
+  "blog-task": {
+   "file": "blog-task.webp",
+   "route": "/workspaces/0moiA9H2oYX/tasks/0moiKNkUuIv",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "title": [689, 111.8, 185.6, 22.5],
+    "payload": [663, 148, 738, 16.5],
+    "draft": [673, 250.5, 718, 42.9],
+    "live": [673, 348.9, 718, 42.9],
+    "instr": [663, 148, 738, 16.5]
+   }
+  },
+  "board-social": {
+   "file": "board-social.webp",
+   "route": "/kanban",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "toast": [1012, 668, 408, 122],
+    "card": [297, 148, 250.5, 64.9],
+    "blog": [1132.5, 148, 250.5, 112.9]
+   }
+  },
+  "x-ask": {
+   "file": "x-ask.webp",
+   "route": "/workspaces/0moiCMsWW1d/tasks/0moiLyfQ9Bt",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "title": [689, 111.8, 233.5, 22.5],
+    "thread": [673, 115.5, 694, 21.4],
+    "card": [673, 344.2, 694, 243],
+    "allow": [686, 545.2, 100, 29],
+    "always": [794, 545.2, 92, 29],
+    "deny": [894, 545.2, 54, 29],
+    "cmd": [711, 643.7, 389, 16.5]
+   }
+  },
+  "x-done": {
+   "file": "x-done.webp",
+   "route": "/workspaces/0moiCMsWW1d/tasks/0moiLyfQ9Bt",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "title": [689, 111.8, 233.5, 22.5],
+    "posted": [673, 441.8, 718, 42.9],
+    "thread": [673, 250.5, 718, 21.4]
+   }
+  },
+  "ev-code-tasks": {
+   "file": "ev-code-tasks.webp",
+   "route": "/events/0moiCN1bgBh",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "t0": [97, 474, 1294, 64.5],
+    "t1": [97, 546.5, 1294, 64.5],
+    "trigger": [97, 292, 1294, 92]
+   }
+  },
+  "hook-deliveries": {
+   "file": "hook-deliveries.webp",
+   "route": "/events/hooks/0moiHvk19cr",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "d0": [306, 443.5, 1068, 36],
+    "d1": [306, 491.5, 1068, 36],
+    "routes": [848, 286.5, 526, 70.5]
+   }
+  }
+ },
+ "viewport": {
+  "width": 1440,
+  "height": 810
+ },
+ "scale": 3
+}

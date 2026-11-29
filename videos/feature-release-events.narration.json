@@ -1,0 +1,168 @@
+{
+  "captions": {
+    "Agent R Q": "AgentRQ",
+    "code changed": "code_changed",
+    "feature released": "feature_released",
+    "blog published": "blog_published",
+    "release scout": "release-scout",
+    "X U R L": "xurl",
+    "F A Q": "FAQ"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "min": 8,
+      "text": "You shipped gift cards on Tuesday. By Friday, nobody knows, because the blog post and the launch thread are still on your someday list."
+    },
+    {
+      "id": "pain",
+      "min": 8,
+      "text": "When you build alone, shipping always wins, and announcing always waits. Every feature nobody hears about is a feature you built for nothing."
+    },
+    {
+      "id": "promise",
+      "min": 10,
+      "text": "So let agents announce it. Every push to main fires an event, and one agent decides if it is a feature. The next ones publish the blog post and the X thread. You only approve the post."
+    },
+    {
+      "id": "sup-pain",
+      "min": 7,
+      "text": "Wiring a pipeline by hand means forms, names and templates. So don't. Ask the supervisor."
+    },
+    {
+      "id": "sup-ask",
+      "min": 10,
+      "text": "Open the supervisor workspace and write the job the way you would tell a person. When code lands on main, check if it is a feature. If it is, write the post, then the thread. Ignore fixes and bumps."
+    },
+    {
+      "id": "sup-plan",
+      "min": 8,
+      "text": "The supervisor answers with a plan. Three workspaces, three events, and a trigger on each one."
+    },
+    {
+      "id": "sup-card",
+      "min": 10,
+      "text": "Then it builds it all with its own tools, and reports back on a card. Code changed goes to release scout, and feature released to the blog. Blog published goes to social."
+    },
+    {
+      "id": "sup-events",
+      "min": 8,
+      "text": "In Events, the three handoffs are there, each with guidelines that tell the sender what to put in it."
+    },
+    {
+      "id": "sup-trigger",
+      "min": 11,
+      "text": "The trigger on code changed is the brain. Release scout gets the task, named after the push. Its instructions say: publish feature released only when the push ships something a customer would notice."
+    },
+    {
+      "id": "sup-chain",
+      "min": 8,
+      "text": "The blog's trigger chains on its own. When the post is done, it fires blog published, so social is next."
+    },
+    {
+      "id": "gh-pain",
+      "min": 7,
+      "text": "One step is yours, because the secret belongs to you. Connect GitHub."
+    },
+    {
+      "id": "gh-hook",
+      "min": 9,
+      "text": "In Events, open Hooks, and add a registration with the built in github hook."
+    },
+    {
+      "id": "gh-secret",
+      "min": 9,
+      "text": "Generate a webhook secret, and limit it to the main branch, so feature branches stay quiet."
+    },
+    {
+      "id": "gh-route",
+      "min": 8,
+      "text": "Route push to code changed, and create it."
+    },
+    {
+      "id": "gh-url",
+      "min": 10,
+      "text": "Copy the payload URL into the repository's webhook settings, with the same secret. It is shown once, so copy it now."
+    },
+    {
+      "id": "scout-pain",
+      "min": 7,
+      "text": "Not every push is news. A dependency bump should never reach your followers."
+    },
+    {
+      "id": "scout-skip",
+      "min": 10,
+      "text": "The first push is a Stripe update and a small cart fix. Release scout reads the commits, says it is not a feature, and publishes nothing. The chain stops right there."
+    },
+    {
+      "id": "scout-board",
+      "min": 8,
+      "text": "The next push ships gift cards. GitHub calls the hook, and a feature check lands on the board at once."
+    },
+    {
+      "id": "scout-yes",
+      "min": 10,
+      "text": "This time the answer is yes. Release scout publishes feature released, with what customers can do now, and a note on what not to promise."
+    },
+    {
+      "id": "scout-event",
+      "min": 7,
+      "text": "The event fires, and the blog has its task."
+    },
+    {
+      "id": "blog-pain",
+      "min": 7,
+      "text": "A launch post is an hour you never seem to have. Now it is a task someone else picks up."
+    },
+    {
+      "id": "blog-task",
+      "min": 10,
+      "text": "The blog agent starts from what release scout sent. It drafts the post in your website's repository, and it keeps the no refunds note from the F A Q."
+    },
+    {
+      "id": "blog-live",
+      "min": 9,
+      "text": "It pushes, waits for the deploy, and opens the live page before it says done."
+    },
+    {
+      "id": "blog-next",
+      "min": 8,
+      "text": "The moment it finishes, blog published fires, and social gets its task."
+    },
+    {
+      "id": "x-pain",
+      "min": 7,
+      "text": "Posting in your name is the one step you should never hand over completely."
+    },
+    {
+      "id": "x-thread",
+      "min": 9,
+      "text": "Social writes the thread first. Four posts, each under the limit, the last one linking the article."
+    },
+    {
+      "id": "x-ask",
+      "min": 9,
+      "text": "Then it asks to run the command that posts it. Nothing goes out until you answer."
+    },
+    {
+      "id": "x-allow",
+      "min": 7,
+      "text": "You read it, and click Allow Once."
+    },
+    {
+      "id": "x-done",
+      "min": 8,
+      "text": "Four of four, posted. The next thread will ask you again."
+    },
+    {
+      "id": "recap",
+      "min": 12,
+      "text": "Every push leaves a trail: both checks on code changed, and every request GitHub sent. You explained it once. Now every feature gets its post and its thread, and you only say yes."
+    },
+    {
+      "id": "cta",
+      "min": 9,
+      "text": "What would you hang on your next push? Tell us in the comments. Agent R Q dot com."
+    }
+  ]
+}
