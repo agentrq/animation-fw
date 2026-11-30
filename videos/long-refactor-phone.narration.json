@@ -1,0 +1,62 @@
+{
+  "captions": {
+    "Agent R Q": "AgentRQ",
+    "Panno": "Pano",
+    "dash dash name devbox": "--name devbox",
+    "migrate slash pay v two": "migrate/pay-v2",
+    "pay v one": "pay/v1",
+    "pay v two": "pay/v2",
+    "v one's": "v1's",
+    "go format": "gofmt",
+    "git remove": "git rm",
+    "twenty twenty six": "2026"
+  },
+  "lines": [
+    { "id": "hook", "min": 9, "text": "You start a migration before lunch: pay v one to pay v two, in a hundred and eighty six files. At minute forty, the agent asks to push. You are in a meeting." },
+    { "id": "pain", "min": 9, "text": "So it waits. An hour of agent time is lost to one Enter key, and the whole afternoon chains you to the desk." },
+    { "id": "promise", "min": 11, "text": "Move the work to a machine that runs all afternoon, and the questions to your phone. The plan is a Panno doc, each batch is a task, safe commands just run, and the push waits for one tap." },
+
+    { "id": "box-pain", "min": 6, "text": "Your laptop sleeps when you close it. A long job needs a computer that doesn't." },
+    { "id": "box-add", "min": 9, "text": "Open Machines and click Add machine. Read the warning first: anyone who can sign in to your account can run commands on that machine." },
+    { "id": "box-enrol", "min": 10, "text": "On the dev box, run the install command, then the enroll command with its one time code. Add dash dash name devbox, so you know it on a small screen." },
+    { "id": "box-online", "min": 8, "text": "devbox comes online, with its CPU and memory. The enroll command started the daemon by itself, so don't start a second one." },
+    { "id": "box-ws", "min": 10, "text": "Make a workspace called shop, in the clone on the dev box. Its mission names the job and the branch, and what the agent must never do: no force push, never touch main." },
+    { "id": "box-start", "min": 10, "text": "In shop, click Start Claude Code. With two machines online, it asks where. Pick devbox, Claude Code, Opus and high effort, then Start an agent." },
+    { "id": "box-close", "min": 8, "text": "The agent now runs in the clone on devbox, and shop shows it online. Close the laptop. The tasks and the questions live in the web app." },
+
+    { "id": "plan-pain", "min": 6, "text": "A six hour job in one prompt drifts. Split it into batches that each build and test on their own." },
+    { "id": "plan-doc", "min": 10, "text": "Open Panno and write the plan as a doc: what moves, the rules for every batch, then six batches as a checklist, by package." },
+    { "id": "plan-assign", "min": 10, "text": "Hover a batch, open its menu, and pick Assign to, shop. The item becomes a task in shop, and its text is the task's title." },
+    { "id": "plan-chip", "min": 9, "text": "Each item now shows its task's status, Not started. Every assigned item is listed under Related tasks, and the counter reads zero of six." },
+    { "id": "plan-read", "min": 9, "text": "Each task ends with a line that names the doc. So the agent reads the rules before every batch, and a rule you change reaches the next one." },
+
+    { "id": "rule-pain", "min": 6, "text": "If every go build stops for a yes, you are back at the desk. Only the risky commands should ask." },
+    { "id": "rule-ask", "min": 9, "text": "The agent takes batch one and posts its progress card. Its first go build arrives as Authorization Required. Click Always Allow." },
+    { "id": "rule-list", "min": 10, "text": "Open Settings, Automations. Always Allow saved a rule on the command's first word: every go command, and every go format command. The trash icon removes one." },
+    { "id": "rule-yolo", "min": 9, "text": "YOLO mode stays off, so everything else still asks. Clear context before each task is on, so batch four doesn't carry batch one." },
+    { "id": "rule-git", "min": 10, "text": "Never click Always Allow on git commit. The rule would be for git, and git covers git push. Allow the narrow git commands in Claude Code's own settings instead." },
+
+    { "id": "phone-pain", "min": 6, "text": "A question on a screen you are not looking at is still a stuck agent." },
+    { "id": "phone-push", "min": 10, "text": "Open Agent R Q in your phone's browser. In shop's Settings, Notifications, tap Enable Push. Push is per browser and per workspace, so do it here, for shop." },
+    { "id": "phone-ask", "min": 10, "text": "Batch one passes its tests, the agent commits, and asks to push. The task turns yellow, Needs input, and your phone buzzes with Reply on, and the batch's title." },
+    { "id": "phone-card", "min": 10, "text": "Tap it. The timeline counts the seconds it waits. The card says why it asks, and shows the exact command: git push origin migrate slash pay v two." },
+    { "id": "phone-allow", "min": 9, "text": "Tap Allow Once. It runs this one time, and the agent carries on. Deny means it doesn't run, and you can reply with what to do instead." },
+
+    { "id": "steer-pain", "min": 6, "text": "Hours later you wonder what it is doing, and whether it is doing it right." },
+    { "id": "steer-card", "min": 10, "text": "Open batch two. The agent keeps one progress card and updates it in place: files moved, each package done, running or queued, and the tests so far." },
+    { "id": "steer-quiet", "min": 8, "text": "An updated card doesn't notify you, so a long batch doesn't buzz every minute. Only the questions do." },
+    { "id": "steer-reply", "min": 10, "text": "Halfway through, you remember that finance re-prints old invoices. Type a reply: invoices from before twenty twenty six keep v one's rounding." },
+    { "id": "steer-delay", "min": 9, "text": "With the send delay at ten seconds, it waits. Cancel, edit, or send now. A reply typed on a phone in a hurry is one you might want back." },
+    { "id": "steer-ack", "min": 9, "text": "The agent answers mid batch. It keeps the old rounding for those invoices, adds a test, and redoes the two files it already moved." },
+    { "id": "steer-traj", "min": 11, "text": "Open Trajectory, then Tools. Every command it asked to run is there in order, with your reply among them. The push says Allowed, by you. The builds say Auto-allowed, by a rule." },
+
+    { "id": "done-pain", "min": 6, "text": "Six batches, and you shouldn't have to tick a single box." },
+    { "id": "done-mid", "min": 10, "text": "Open the plan. Three of six, counted for you. Each box ticked itself when its task completed, and batch three is running now." },
+    { "id": "done-order", "min": 10, "text": "Batch five finished before three and four. The queue offers the oldest first, but moves on when one isn't taken. So keep every batch independent." },
+    { "id": "done-pr", "min": 10, "text": "Batch six deletes the old client, runs every test, and opens the pull request. Three asks: git remove, the push, and the pull request, each one tap on the phone." },
+    { "id": "done-all", "min": 8, "text": "Six of six. Every box ticked itself, and all six tasks are done. What is left is the review, and that one is yours." },
+
+    { "id": "recap", "min": 12, "text": "The agent runs on the dev box, the plan tracks itself in Panno, safe commands run on their own, and the push waits for one tap on your phone. An afternoon at the desk becomes a few taps." },
+    { "id": "cta", "min": 9, "text": "What would you migrate if the questions came to your pocket? Tell us in the comments. Agent R Q dot com." }
+  ]
+}

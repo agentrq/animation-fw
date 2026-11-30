@@ -1,0 +1,304 @@
+{
+ "shots": {
+  "machines-add": {
+   "file": "machines-add.webp",
+   "route": "/machines",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "add": [1264, 41, 127, 32],
+    "warning": [310, 198, 1060, 34.5],
+    "platform": [310, 248.5, 244, 39],
+    "install": [310, 303.5, 1060, 78],
+    "enrol": [310, 393.5, 1060, 62],
+    "panel": [289, 121, 1102, 355.5],
+    "laptop": [289, 500.5, 545, 199.5]
+   }
+  },
+  "machines-online": {
+   "file": "machines-online.webp",
+   "route": "/machines",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "devbox": [289, 121, 545, 199.5],
+    "laptop": [846, 121, 545, 199.5],
+    "add": [1264, 41, 127, 32]
+   }
+  },
+  "ws-general": {
+   "file": "ws-general.webp",
+   "route": "/workspaces/0msHmrguLYr/settings",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "name": [546, 162, 185, 42],
+    "workdir": [755, 162, 603, 42],
+    "mission": [546, 339, 812, 182]
+   }
+  },
+  "start-form": {
+   "file": "start-form.webp",
+   "route": "/workspaces/0msHmrguLYr",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "form": [706, 158.8, 652, 537.5],
+    "folder": [770, 203.8, 133.4, 16],
+    "devbox": [727, 255.3, 301, 34],
+    "laptop": [1036, 255.3, 301, 34],
+    "what": [732, 329.3, 113, 29],
+    "start": [1181.6, 637.3, 155.4, 38]
+   }
+  },
+  "ws-online": {
+   "file": "ws-online.webp",
+   "route": "/workspaces/0msHmrguLYr",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "head": [311, 41, 450.8, 30]
+   }
+  },
+  "pano-plan": {
+   "file": "pano-plan.webp",
+   "route": "/pano/0msHwyxZoqD",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "title": [330, 154, 668, 37.5],
+    "body": [330, 302, 668, 393.2],
+    "rules": [330, 364.3, 668, 20.9],
+    "batches": [330, 511.2, 668, 20.9],
+    "list": [330, 539.1, 668, 156.1],
+    "progress": [330, 228, 384, 33]
+   }
+  },
+  "pano-menu": {
+   "file": "pano-menu.webp",
+   "route": "/pano/0msKWcwWFYj",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "menu": [309.3, 565.1, 256, 147.5],
+    "shop": [310.3, 651.6, 254, 28],
+    "item": [330, 539.1, 668, 23.1],
+    "dots": [308.3, 540.5, 19.6, 19.6]
+   }
+  },
+  "pano-assigned": {
+   "file": "pano-assigned.webp",
+   "route": "/pano/0msHwyxZoqD",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "progress": [330, 228, 384, 33],
+    "chip": [810.6, 543.3, 122.6, 18.6],
+    "chips": [330, 539.1, 668, 179.2],
+    "related": [1071, 254.5, 320, 151]
+   }
+  },
+  "task-desc": {
+   "file": "task-desc.webp",
+   "route": "/workspaces/0msHmrguLYr/tasks/0msHxlbEEjd",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "title": [311, 41, 450.8, 30],
+    "pano": [676, 228.5, 712, 42.9]
+   }
+  },
+  "b1-ask": {
+   "file": "b1-ask.webp",
+   "route": "/workspaces/0msHmrguLYr/tasks/0msHxlbEEjd",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "card": [305, 178, 319, 21.1],
+    "cmd": [686, 459.3, 668, 41],
+    "once": [686, 521.3, 100, 29],
+    "always": [794, 521.3, 92, 29],
+    "deny": [894, 521.3, 54, 29]
+   }
+  },
+  "automations": {
+   "file": "automations.webp",
+   "route": "/workspaces/0msHmrguLYr/settings",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "list": [546, 138, 812, 19.5],
+    "go": [613, 241.1, 29.6, 16],
+    "gofmt": [613, 317.1, 50.4, 16],
+    "yolo": [546, 416.4, 812, 92],
+    "clear": [546, 573.4, 812, 103.5]
+   }
+  },
+  "phone-notif": {
+   "file": "phone-notif.webp",
+   "route": "/workspaces/0msHmrguLYr/settings",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "push": [590, 534, 126, 33],
+    "email": [590, 489, 142, 34],
+    "message": [590, 341, 277, 61],
+    "phone": [553, 25, 351, 760]
+   }
+  },
+  "phone-list": {
+   "file": "phone-list.webp",
+   "route": "/workspaces/0msHmrguLYr",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "task": [575, 201, 308, 19],
+    "phone": [553, 25, 351, 760]
+   }
+  },
+  "phone-ask": {
+   "file": "phone-ask.webp",
+   "route": "/workspaces/0msHmrguLYr/tasks/0msHxlbEEjd",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "once": [576, 506, 90, 26],
+    "always": [673, 506, 83, 26],
+    "deny": [763, 506, 49, 26],
+    "cmd": [576, 424, 292, 64],
+    "why": [564, 278, 315, 19],
+    "phone": [553, 25, 351, 760]
+   }
+  },
+  "phone-allowed": {
+   "file": "phone-allowed.webp",
+   "route": "/workspaces/0msHmrguLYr/tasks/0msHxlbEEjd",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "phone": [553, 25, 351, 760]
+   }
+  },
+  "b1-start": {
+   "file": "b1-start.webp",
+   "route": "/workspaces/0msHmrguLYr/tasks/0msHxlbEEjd",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "card": [690, 270, 684, 238.3],
+    "title": [690, 270, 684, 19.4],
+    "bar": [690, 355.6, 684, 6]
+   }
+  },
+  "b2-card": {
+   "file": "b2-card.webp",
+   "route": "/workspaces/0msHmrguLYr/tasks/0msHy4DwRs5",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "card": [690, 270, 684, 238.3],
+    "title": [690, 270, 684, 19.4],
+    "bar": [690, 355.6, 684, 6],
+    "billing": [711, 604.3, 160, 16.5],
+    "invoice": [722, 403, 95, 21.4],
+    "tests": [690, 486.9, 684, 21.4],
+    "working": [697, 561.3, 117, 16.5]
+   }
+  },
+  "b2-steer": {
+   "file": "b2-steer.webp",
+   "route": "/workspaces/0msHmrguLYr/tasks/0msHy4DwRs5",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "count": [757.4, 417.3, 81, 13.5],
+    "cancel": [1189, 504.7, 69, 25],
+    "now": [1266, 504.7, 86, 25]
+   }
+  },
+  "b2-ack": {
+   "file": "b2-ack.webp",
+   "route": "/workspaces/0msHmrguLYr/tasks/0msHy4DwRs5",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "mine": [756.4, 411.3, 596.6, 42.9],
+    "ack": [673, 519.6, 694, 64.3],
+    "line": [756.4, 411.3, 596.6, 42.9]
+   }
+  },
+  "b2-traj": {
+   "file": "b2-traj.webp",
+   "route": "/workspaces/0msHmrguLYr/tasks/0msHy4DwRs5",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "filters": [937.1, 308, 60.2, 23.5],
+    "all": [673, 308, 44.3, 23.5]
+   }
+  },
+  "b2-traj-tools": {
+   "file": "b2-traj-tools.webp",
+   "route": "/workspaces/0msHmrguLYr/tasks/0msHy4DwRs5",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "tools": [937.1, 308, 60.2, 23.5],
+    "push": [705.4, 496.5, 180.6, 16.5],
+    "build": [705.4, 396, 180.6, 16.5],
+    "status": [1053, 498.5, 338, 16.5]
+   }
+  },
+  "b2-traj-auto": {
+   "file": "b2-traj-auto.webp",
+   "route": "/workspaces/0msHmrguLYr/tasks/0msHy4DwRs5",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "build": [705.4, 396, 195.6, 16.5],
+    "status": [1053, 498.5, 338, 16.5]
+   }
+  },
+  "pano-mid": {
+   "file": "pano-mid.webp",
+   "route": "/pano/0msHwyxZoqD",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "progress": [330, 214, 384, 33],
+    "list": [330, 525.1, 668, 179.2],
+    "related": [1071, 240.5, 320, 151],
+    "b1": [330, 525.1, 668, 23.1],
+    "b3": [330, 578.3, 668, 23.1],
+    "b5": [330, 631.5, 668, 23.1]
+   }
+  },
+  "b6-task": {
+   "file": "b6-task.webp",
+   "route": "/workspaces/0msHmrguLYr/tasks/0msHzaVbcaj",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "card": [690, 270, 660, 19.4],
+    "pr": [673, 639.7, 694, 21.4],
+    "link": [1052, 641.7, 241, 16]
+   }
+  },
+  "pano-done": {
+   "file": "pano-done.webp",
+   "route": "/pano/0msHwyxZoqD",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "progress": [330, 214, 384, 33],
+    "list": [330, 525.1, 668, 179.2],
+    "related": [1071, 240.5, 320, 151]
+   }
+  }
+ },
+ "viewport": {
+  "width": 1440,
+  "height": 810
+ },
+ "scale": 3
+}
