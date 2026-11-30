@@ -1,0 +1,61 @@
+{
+  "captions": {
+    "Agent R Q": "AgentRQ",
+    "shop web": "shop-web",
+    "deps weekly": "deps/weekly",
+    "E S lint": "eslint",
+    "E S lint nine": "eslint 9",
+    "E S lint eight": "eslint 8",
+    "upgrade E S lint to nine": "upgrade-eslint-to-9",
+    "Upgrade E S lint to nine": "Upgrade eslint to 9",
+    "Try E S lint nine": "Try eslint 9",
+    "deps E S lint nine": "deps/eslint-9",
+    "three eighteen": "#318"
+  },
+  "lines": [
+    { "id": "hook", "min": 9, "text": "Monday morning. Dependabot has opened thirty pull requests, one per package, each with its own CI run, each in conflict with the other twenty nine. Nobody merges them." },
+    { "id": "pain", "min": 9, "text": "They go stale, get rebased, and go stale again. Six months later a security fix needs a new major version, and ten small upgrades have become one two week project." },
+    { "id": "promise", "min": 11, "text": "So make it one pull request a week. Every Monday at nine, an agent upgrades every patch and minor version on one branch, runs the tests, and opens a pull request when you say yes. Major versions wait on a card for you to pick." },
+
+    { "id": "ws-pain", "min": 6, "text": "An agent that touches your dependencies needs a home of its own, and a leash." },
+    { "id": "ws-make", "min": 9, "text": "Make a workspace called deps. Its mission says what it is for: one weekly pull request, never a major version on its own, and never a push to main." },
+    { "id": "ws-dir", "min": 10, "text": "Set the working directory to the repository's checkout, shop web here. Then open Automations, and leave YOLO mode off, so every command your settings don't allow waits for you." },
+
+    { "id": "task-pain", "min": 6, "text": "Instructions you retype every Monday drift. Write them once." },
+    { "id": "task-new", "min": 8, "text": "In deps, click New Task, and type the title, Weekly dependency upgrades. Every run gets this title." },
+    { "id": "task-body", "min": 12, "text": "The description is the whole playbook. Make a branch from main, run npm outdated, and upgrade every patch and minor version in one go. Run the tests and the build. If one fails, pin that package back and say so." },
+    { "id": "task-body2", "min": 9, "text": "Then open one pull request, reply with the results, and put the majors on a card with a button each. Never install a major." },
+    { "id": "task-agent", "min": 7, "text": "Leave Agent picked, and YOLO off. The agent works on it, and asks you first." },
+    { "id": "task-sched", "min": 10, "text": "Now click the calendar button. Choose Repeated, set the frequency to Weekly, and the time to nine o'clock in the morning, in your own time zone." },
+    { "id": "task-day", "min": 8, "text": "Weekly repeats on the day you create the task. On any other day, choose Custom, and tick only Monday." },
+    { "id": "task-cron", "min": 10, "text": "The line at the bottom is what Agent R Q saves: a cron expression in UTC, seven o'clock on Mondays for Athens, and the time until the first run. Then click the arrow to create it." },
+
+    { "id": "run-pain", "min": 6, "text": "A schedule that piles up runs while you are away is worse than none." },
+    { "id": "run-list", "min": 8, "text": "The task now sits under Scheduled in deps, with the time until its next run. Click it." },
+    { "id": "run-runs", "min": 10, "text": "The badge says it runs weekly, on Mondays at nine. Under Recent Instances, each run is a task of its own, newest first, back to November the ninth." },
+    { "id": "run-skip", "min": 10, "text": "Runs never pile up. If last week's run is still not started or ongoing at nine, that week is skipped. An agent that was off for a month finds one run, not four." },
+    { "id": "run-start", "min": 10, "text": "Today at nine, the scheduler made the run, and the agent picked it up. Fourteen packages are behind: eleven patch or minor, and three major." },
+    { "id": "run-tests", "min": 11, "text": "It upgrades the eleven on one branch, deps weekly, then runs the tests and the build. Two hundred and fourteen tests pass, the build is clean, and nothing had to be pinned back." },
+
+    { "id": "pr-pain", "min": 6, "text": "Nothing leaves your machine without a yes from you." },
+    { "id": "pr-ask", "min": 10, "text": "The agent committed, and asked to push the branch. Now it asks to open the pull request, and shows the exact command, with the branch and the title." },
+    { "id": "pr-allow", "min": 6, "text": "You read it, and click Allow Once." },
+    { "id": "pr-open", "min": 11, "text": "One pull request for the week: shop web three eighteen, with eleven packages, patch and minor only. The Links bar on the task picks it up, so you find it from the run later." },
+
+    { "id": "maj-pain", "min": 6, "text": "Major versions break things. They need a decision, not a script." },
+    { "id": "maj-card", "min": 11, "text": "So the agent puts them on a card. React router, E S lint and tailwind, each with the current and the latest version, what breaks, and a link to the upgrade guide." },
+    { "id": "maj-eslint", "min": 11, "text": "For E S lint eight to nine, the flat config is the default, and the old config files are no longer read. It only runs on developer machines, so it makes a good first major." },
+    { "id": "maj-try", "min": 6, "text": "Click Try E S lint nine." },
+    { "id": "maj-task", "min": 11, "text": "Your click arrives as your reply, with the package and its versions. The agent makes a task, Upgrade E S lint to nine, with the migration steps, and the card is answered." },
+
+    { "id": "fork-pain", "min": 7, "text": "A two day migration in the same checkout would block next Monday's run." },
+    { "id": "fork-hover", "min": 9, "text": "The new task waits under Not Started in deps. Hover over it, and click the bolt: Spin up in a fork." },
+    { "id": "fork-pop", "min": 11, "text": "Spin up names the fork after the task, upgrade E S lint to nine, and runs it on your machine. Click Spin Up. It forks deps, moves the task, and starts an agent there." },
+    { "id": "fork-work", "min": 10, "text": "The fork sits under deps, with its own agent. It works in its own git worktree, on branch deps E S lint nine, so the deps checkout stays on main." },
+    { "id": "fork-pr", "min": 10, "text": "After your Allow Once, it opens a pull request for E S lint nine alone, with four lint fixes, and completes the task." },
+    { "id": "fork-merge", "min": 11, "text": "When that pull request is merged, right click the fork, and choose Merge into deps. Tick Delete the fork's folder. Its branch is kept. Then click Merge." },
+
+    { "id": "recap", "min": 11, "text": "One schedule. One tested pull request a week, opened when you say yes. Majors on a card, and every one you pick gets a fork of its own." },
+    { "id": "cta", "min": 9, "text": "Which dependency would you never let an agent upgrade? Tell us in the comments. Agent R Q dot com." }
+  ]
+}
