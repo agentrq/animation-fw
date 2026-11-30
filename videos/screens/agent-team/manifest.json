@@ -1,0 +1,605 @@
+{
+ "shots": {
+  "sup-ask": {
+   "file": "sup-ask.webp",
+   "route": "/workspaces/0msGhmKf0eT/tasks/new",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "title": [
+     367,
+     232.3,
+     908,
+     19.5
+    ],
+    "body": [
+     329,
+     258,
+     1022,
+     160
+    ],
+    "form": [
+     328,
+     218,
+     1024,
+     254
+    ],
+    "submit": [
+     1303,
+     427,
+     36,
+     36
+    ]
+   }
+  },
+  "sup-reply": {
+   "file": "sup-reply.webp",
+   "route": "/workspaces/0msGhmKf0eT/tasks/0msHI9tq96z",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "plan": [
+     673,
+     216,
+     718,
+     64.3
+    ],
+    "card": [
+     673,
+     338.3,
+     718,
+     263.1
+    ],
+    "yours": [
+     690,
+     541.5,
+     684,
+     42.9
+    ]
+   }
+  },
+  "dir-planner": {
+   "file": "dir-planner.webp",
+   "route": "/workspaces/0msHISRRaAn/settings",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "name": [
+     546,
+     162,
+     185,
+     42
+    ],
+    "workdir": [
+     755,
+     162,
+     603,
+     42
+    ],
+    "mission": [
+     546,
+     339,
+     812,
+     182
+    ]
+   }
+  },
+  "dir-reviewer": {
+   "file": "dir-reviewer.webp",
+   "route": "/workspaces/0msHRKOyV2j/settings",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "name": [
+     546,
+     162,
+     185,
+     42
+    ],
+    "workdir": [
+     755,
+     162,
+     603,
+     42
+    ],
+    "mission": [
+     546,
+     339,
+     812,
+     182
+    ]
+   }
+  },
+  "events": {
+   "file": "events.webp",
+   "route": "/events",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "plan_ready": [
+     289,
+     379.5,
+     1102,
+     64
+    ],
+    "code_changed": [
+     289,
+     307.5,
+     1102,
+     64
+    ],
+    "changes_requested": [
+     289,
+     235.5,
+     1102,
+     64
+    ],
+    "review_passed": [
+     289,
+     163.5,
+     1102,
+     64
+    ]
+   }
+  },
+  "ev-plan": {
+   "file": "ev-plan.webp",
+   "route": "/events/0msHRKSNgbV",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "name": [
+     390.8,
+     45,
+     138,
+     27
+    ],
+    "guide": [
+     289,
+     156,
+     1102,
+     46
+    ],
+    "trigger": [
+     289,
+     292,
+     1102,
+     92
+    ],
+    "emits": [
+     397,
+     351,
+     135,
+     20
+    ],
+    "assignee": [
+     350,
+     351,
+     41,
+     20
+    ]
+   }
+  },
+  "trig-plan": {
+   "file": "trig-plan.webp",
+   "route": "/events/0msHRKSNgbV",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "ws": [
+     310,
+     397.5,
+     518,
+     42
+    ],
+    "title": [
+     852,
+     397.5,
+     518,
+     42
+    ],
+    "body": [
+     311,
+     569,
+     1058,
+     156.5
+    ],
+    "form": [
+     289,
+     292,
+     1102,
+     670
+    ]
+   }
+  },
+  "trig-plan-2": {
+   "file": "trig-plan-2.webp",
+   "route": "/events/0msHRKSNgbV",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "emit": [
+     992,
+     625,
+     378,
+     42
+    ],
+    "who": [
+     310,
+     603,
+     303,
+     103
+    ],
+    "submit": [
+     1233.8,
+     739,
+     136.2,
+     38
+    ]
+   }
+  },
+  "ev-code": {
+   "file": "ev-code.webp",
+   "route": "/events/0msHRKUeTe1",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "name": [
+     390.8,
+     45,
+     165.6,
+     27
+    ],
+    "trigger": [
+     289,
+     292,
+     1102,
+     92
+    ],
+    "guide": [
+     289,
+     156,
+     1102,
+     46
+    ]
+   }
+  },
+  "ev-passed": {
+   "file": "ev-passed.webp",
+   "route": "/events/0msHRKcbFHp",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "name": [
+     390.8,
+     45,
+     179.4,
+     27
+    ],
+    "trigger": [
+     289,
+     292,
+     1102,
+     92
+    ],
+    "assignee": [
+     350,
+     351,
+     46,
+     20
+    ]
+   }
+  },
+  "fan-ask": {
+   "file": "fan-ask.webp",
+   "route": "/workspaces/0msHISRRaAn/tasks/new",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "title": [
+     367,
+     232.3,
+     908,
+     19.5
+    ],
+    "body": [
+     329,
+     258,
+     1022,
+     160
+    ],
+    "form": [
+     328,
+     218,
+     1024,
+     254
+    ],
+    "submit": [
+     1303,
+     427,
+     36,
+     36
+    ]
+   }
+  },
+  "fan-event": {
+   "file": "fan-event.webp",
+   "route": "/events/0msHRKSNgbV",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "trigger": [
+     289,
+     292,
+     1102,
+     92
+    ],
+    "emits": [
+     397,
+     351,
+     135,
+     20
+    ],
+    "t0": [
+     289,
+     474,
+     1102,
+     64.5
+    ],
+    "t1": [
+     289,
+     546.5,
+     1102,
+     64.5
+    ],
+    "t2": [
+     289,
+     619,
+     1102,
+     64.5
+    ]
+   }
+  },
+  "fan-board": {
+   "file": "fan-board.webp",
+   "route": "/workspaces/0msHPYHBEGr",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "bolt": [
+     511,
+     329.6,
+     22,
+     22
+    ],
+    "r0": [
+     305,
+     271.5,
+     319,
+     21.1
+    ],
+    "r1": [
+     305,
+     359.6,
+     319,
+     21.1
+    ],
+    "r2": [
+     305,
+     447.8,
+     319,
+     21.1
+    ]
+   }
+  },
+  "fan-spin": {
+   "file": "fan-spin.webp",
+   "route": "/workspaces/0msHPYHBEGr",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "pop": [
+     530,
+     167.8,
+     380,
+     474.5
+    ],
+    "what": [
+     547,
+     206.8,
+     346,
+     33
+    ],
+    "go": [
+     547,
+     587.3,
+     91.7,
+     38
+    ]
+   }
+  },
+  "fan-fork": {
+   "file": "fan-fork.webp",
+   "route": "/workspaces/0msHxdlqAJJ/tasks/0msHvPG9tcT",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "msg": [
+     673,
+     216,
+     718,
+     42.9
+    ],
+    "title": [
+     689,
+     111.8,
+     176.6,
+     22.5
+    ]
+   }
+  },
+  "rev-task": {
+   "file": "rev-task.webp",
+   "route": "/workspaces/0msHRKOyV2j/tasks/0msIjAQ1rGv",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "branch": [
+     676,
+     212.6,
+     712,
+     85.8
+    ],
+    "check": [
+     676,
+     212.6,
+     712,
+     85.8
+    ],
+    "title": [
+     689,
+     111.8,
+     181.1,
+     22.5
+    ]
+   }
+  },
+  "rev-pass": {
+   "file": "rev-pass.webp",
+   "route": "/workspaces/0msHRKOyV2j/tasks/0msIjAQ1rGv",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "msg": [
+     673,
+     216,
+     718,
+     42.9
+    ]
+   }
+  },
+  "rev-bug": {
+   "file": "rev-bug.webp",
+   "route": "/workspaces/0msHRKOyV2j/tasks/0msIjLiZspB",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "msg": [
+     673,
+     216,
+     718,
+     42.9
+    ],
+    "list": [
+     673,
+     266,
+     718,
+     46.1
+    ]
+   }
+  },
+  "rev-move": {
+   "file": "rev-move.webp",
+   "route": "/workspaces/0msHPYHBEGr",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "dialog": [
+     0,
+     0,
+     1440,
+     810
+    ],
+    "fork": [
+     586,
+     431.1,
+     324,
+     40.5
+    ],
+    "move": [
+     840.6,
+     579.3,
+     82.4,
+     38
+    ]
+   }
+  },
+  "merge-task": {
+   "file": "merge-task.webp",
+   "route": "/workspaces/0msHISRRaAn/tasks/0msIkD0cks9",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "branch": [
+     676,
+     212.6,
+     712,
+     64.3
+    ],
+    "human": [
+     319,
+     243,
+     48.8,
+     19
+    ],
+    "title": [
+     689,
+     111.8,
+     220.7,
+     22.5
+    ]
+   }
+  },
+  "merge-menu": {
+   "file": "merge-menu.webp",
+   "route": "/workspaces/0msHPYHBEGr",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "item": [
+     156,
+     366,
+     134,
+     16.5
+    ]
+   }
+  },
+  "merge-fork": {
+   "file": "merge-fork.webp",
+   "route": "/workspaces/0msHPYHBEGr",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "dialog": [
+     0,
+     0,
+     1440,
+     810
+    ],
+    "msg": [
+     585,
+     333.1,
+     326,
+     91
+    ],
+    "box": [
+     585,
+     440.1,
+     326,
+     17.9
+    ],
+    "go": [
+     835.5,
+     498.9,
+     87.5,
+     38
+    ]
+   }
+  }
+ },
+ "viewport": {
+  "width": 1440,
+  "height": 810
+ },
+ "scale": 3
+}

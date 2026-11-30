@@ -47,6 +47,7 @@ export const POSTERS = [
   { slug: 'run-anywhere', kicker: 'MACHINES', headline: ['Run agents', 'anywhere.'], sub: 'Your machines, started from the browser.', shot: 'term-4', crop: [60, 30, 760, 260], chip: 'Claude Code, live in a tab', mascots: ['claude', 'codex', 'agy', 'hermes'] },
   { slug: 'feature-release-events', kicker: 'EVENT-DRIVEN AGENTS', headline: ['Ship it.', 'Agents say so.'], sub: 'A blog post and an X thread, every feature.', shot: 'x-ask', crop: [650, 300, 740, 300], chip: 'you approve every post', mascots: ['claude', 'codex', 'hermes'] },
   { slug: 'sentry-triage', kicker: 'SENTRY + AI AGENTS', headline: ['Sentry fires.', 'Agent fixes.'], sub: 'Fix PRs for issues, alerts to you.', shot: 'fix-ask', crop: [660, 270, 740, 290], chip: 'you approve the fix PR', mascots: ['claude', 'codex', 'hermes'] },
+  { slug: 'agent-team', kicker: 'AI AGENT TEAM', headline: ['Plan. Build.', 'Review.'], sub: 'Three agents, one branch each.', shot: 'fan-fork', crop: [16, 280, 250, 240], chip: 'three forks, side by side', mascots: ['claude', 'codex', 'hermes'] },
 ];
 
 // The crop, at the shots' own 3x, as a data URI.
