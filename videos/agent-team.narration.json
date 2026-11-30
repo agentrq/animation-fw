@@ -1,0 +1,47 @@
+{
+  "captions": {},
+  "lines": [
+    { "id": "hook", "min": 9, "text": "You give one agent the whole gift card feature. Three hours later it is still on step two, and it just approved its own code." },
+    { "id": "pain", "min": 9, "text": "One agent is slow, and it grades its own homework. Start three in one folder, and they fight over the same files, the same branch and the same port." },
+    { "id": "promise", "min": 11, "text": "So build a small team. A planner splits the work. Builders write it at the same time, each in its own git worktree. A reviewer reads every change, events pass the work along, and you merge." },
+
+    { "id": "sup-pain", "min": 7, "text": "A team by hand is three workspaces, four events and four triggers. So ask the supervisor." },
+    { "id": "sup-ask", "min": 10, "text": "Open the supervisor workspace and describe the team. A planner that never edits code, builders that work in parallel, a reviewer, and a merge that stays yours." },
+    { "id": "sup-plan", "min": 8, "text": "The supervisor answers with a plan: one workspace per role, and one event for every handoff." },
+    { "id": "sup-card", "min": 10, "text": "Then it builds it with its own tools, and reports back on a card. Planner, builder and reviewer appear in the sidebar, each with its role written in its mission." },
+
+    { "id": "dir-pain", "min": 7, "text": "Two agents in one folder overwrite each other's files. Every role needs its own checkout." },
+    { "id": "dir-tree", "min": 10, "text": "In your repository, run git worktree add twice: shop build for the builder, and shop review for the reviewer. Both are detached, so main stays free." },
+    { "id": "dir-set", "min": 9, "text": "The supervisor can't pick folders on your computer, so this step is yours. In each workspace's settings, set the working directory." },
+    { "id": "dir-mission", "min": 10, "text": "The mission is the role. The planner plans and never edits code. It fires plan ready once per work item, with the files that item may change." },
+
+    { "id": "wire-pain", "min": 7, "text": "Copying one agent's answer into the next agent's chat makes you the glue." },
+    { "id": "wire-events", "min": 9, "text": "In Events, the four handoffs are there: plan ready, code changed, changes requested and review passed." },
+    { "id": "wire-trigger", "min": 10, "text": "Open plan ready and edit its trigger. Builder gets the task, titled Build a plan item, and the event payload drops in what the planner sent." },
+    { "id": "wire-fire", "min": 9, "text": "Under When the task is completed, fire, it picks code changed. So every finished build calls the reviewer by itself." },
+    { "id": "wire-review", "min": 10, "text": "The reviewer's trigger fires nothing by itself. A trigger chains one event, and a review has two outcomes, so the reviewer publishes the one it means." },
+    { "id": "wire-human", "min": 9, "text": "And review passed goes to planner, assigned to Human. The loop ends with a task for you, not with an agent merging to main." },
+
+    { "id": "fan-pain", "min": 7, "text": "Three tasks in one queue still run one after another." },
+    { "id": "fan-ask", "min": 9, "text": "Ask the planner for the feature. Plan gift cards for checkout: buy a card, and redeem it when you pay." },
+    { "id": "fan-event", "min": 10, "text": "The planner reads the code and fires plan ready three times. The event's page lists three builder tasks: the model, the redeem step and the checkout field." },
+    { "id": "fan-spin", "min": 10, "text": "In builder, hover a task and click the bolt, Spin up. It forks builder, names the fork after the task, moves the task in, and starts an agent on your machine." },
+    { "id": "fan-forks", "min": 10, "text": "Three forks sit under builder in the sidebar. On the machine, each fork gets its own git worktree on a new branch, so no two agents share a folder." },
+    { "id": "fan-work", "min": 9, "text": "The model builder answers from its own worktree, on feat gift card model, while the other two work at the same time." },
+    { "id": "fan-share", "min": 8, "text": "Forks share the builder's memory and skills. A lesson one builder saves, the other two read on their next task." },
+
+    { "id": "rev-pain", "min": 6, "text": "An agent that grades its own work always passes." },
+    { "id": "rev-task", "min": 10, "text": "When a builder finishes, it fires code changed, and the reviewer gets a task. The branch to review, and where to look first, come from the payload." },
+    { "id": "rev-detach", "min": 10, "text": "The reviewer switches to that branch, detached, in its own checkout. Worktrees share one repository, so there is nothing to push or fetch." },
+    { "id": "rev-bug", "min": 10, "text": "The checkout field passes. The redeem step does not: a card worth more than the order makes the total negative. So the reviewer fires changes requested, with a numbered list." },
+    { "id": "rev-move", "min": 10, "text": "Fix review comments lands in builder, not in the fork that wrote the branch. Right click it, choose Move Task, pick that fork, and click Move." },
+
+    { "id": "merge-pain", "min": 6, "text": "Nothing reaches main until a person says so." },
+    { "id": "merge-task", "min": 9, "text": "Review passed gives you a task in planner, marked Human, with the branch and the commit. Merge it the way you always do." },
+    { "id": "merge-fork", "min": 10, "text": "Then right click the fork and choose Merge into builder. Its agent stops, and its tasks come back with their threads." },
+    { "id": "merge-folder", "min": 10, "text": "Tick Delete the fork's folder to remove the worktree too. The git branch stays, so no commit is lost. A fork with unfinished tasks can't be merged at all." },
+
+    { "id": "recap", "min": 12, "text": "One request became three branches, built side by side, and each one read by a reviewer before it reached you. The planner splits, the builders build, the reviewer checks, and you merge." },
+    { "id": "cta", "min": 9, "text": "Which role would you add to your agent team? Tell us in the comments. Agent R Q dot com." }
+  ]
+}
