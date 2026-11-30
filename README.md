@@ -144,10 +144,14 @@ alerts become a Human task, and every delivery is logged),
 `videos/agent-team.js` (about 6.5 minutes, a planner, builder and reviewer team: the supervisor creates the three
 workspaces with their events and triggers, each works in its own git worktree, the builder spins up a fork per plan
 item, the reviewer passes one and sends one back, and you merge each fork into the builder, with the worktree terminal
-drawn) and
+drawn),
 `videos/long-refactor-phone.js` (about 7.5 minutes, a long refactor on a dev box: a Pano plan split into batch
 tasks, Always Allow rules for safe commands, and every push approved from a phone, shot in a phone-sized browser and
-framed on a drawn handset)
+framed on a drawn handset) and
+`videos/ai-code-review.js` (about 7 minutes, AI code review on every pull request: the agent saves a code-review
+skill, the github hook routes only pr.labeled for the agent-review label, the agent replies with a ranked findings
+card, Post review and Allow Once post it, a developer's pushback becomes a memory the next review honors, and the
+Always Allow rule is deleted)
 are the examples: each
 chapter opens on a pain in the house style, then shows the fix on screenshots of the real app. The pieces they share
 are in `videos/house.js`: the pain card (kicker, headline, a line under it, art on the right), the logo, the ground, and
