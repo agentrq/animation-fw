@@ -134,10 +134,13 @@ Whisper on your machine, presets, the send delay, single-key shortcuts and /clea
 `videos/agent-cards.js` (about 6.5 minutes, A2UI cards an agent sends in a task: charts, a status card, a list, media,
 buttons, a form asked with elicit and a live card, all with real data),
 `videos/task-manager.js` (about 9 minutes, how a task board for AI agents should work: the loop every task goes through,
-on the screens of the videos above, with the mesher.sh tools chapter drawn) and
+on the screens of the videos above, with the mesher.sh tools chapter drawn),
 `videos/feature-release-events.js` (about 5.5 minutes, event-driven agents for a solo founder: the supervisor wires
 three events and triggers, a GitHub push hook fires code_changed, release-scout decides if it is a feature, then a blog
-post and an X thread follow, posted only after Allow Once)
+post and an X thread follow, posted only after Allow Once) and
+`videos/sentry-triage.js` (about 6.5 minutes, Sentry errors triaged by an agent: a Sentry hook routes new and
+regressed issues to an agent that finds the root cause and opens a fix pull request after Allow Once, while critical
+alerts become a Human task, and every delivery is logged)
 are the examples: each
 chapter opens on a pain in the house style, then shows the fix on screenshots of the real app. The pieces they share
 are in `videos/house.js`: the pain card (kicker, headline, a line under it, art on the right), the logo, the ground, and

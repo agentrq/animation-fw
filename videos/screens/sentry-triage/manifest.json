@@ -1,0 +1,588 @@
+{
+ "shots": {
+  "ws-general": {
+   "file": "ws-general.webp",
+   "route": "/workspaces/0mqA2kRRlPZ/settings",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "name": [
+     546,
+     162,
+     185,
+     42
+    ],
+    "workdir": [
+     755,
+     162,
+     603,
+     42
+    ],
+    "mission": [
+     546,
+     339,
+     812,
+     182
+    ]
+   }
+  },
+  "ws-yolo": {
+   "file": "ws-yolo.webp",
+   "route": "/workspaces/0mqA2kRRlPZ/settings",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "yolo": [
+     546,
+     507.9,
+     812,
+     92
+    ]
+   }
+  },
+  "events": {
+   "file": "events.webp",
+   "route": "/events",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "issue": [
+     354,
+     248.5,
+     892,
+     20
+    ],
+    "alert": [
+     354,
+     176.5,
+     892,
+     20
+    ],
+    "newev": [
+     1276,
+     41,
+     115,
+     32
+    ]
+   }
+  },
+  "trig-issue": {
+   "file": "trig-issue.webp",
+   "route": "/events/0mqA2kZOX3N",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "ws": [
+     310,
+     417.5,
+     518,
+     42
+    ],
+    "title": [
+     852,
+     417.5,
+     518,
+     42
+    ],
+    "body": [
+     311,
+     589,
+     1058,
+     156.5
+    ],
+    "form": [
+     289,
+     312,
+     1102,
+     670
+    ]
+   }
+  },
+  "trig-issue-2": {
+   "file": "trig-issue-2.webp",
+   "route": "/events/0mqA2kZOX3N",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "body": [
+     311,
+     165,
+     1058,
+     388
+    ],
+    "who": [
+     310,
+     602.5,
+     303,
+     103
+    ],
+    "yolo": [
+     653,
+     602.5,
+     299,
+     103
+    ],
+    "submit": [
+     1233.8,
+     738.5,
+     136.2,
+     38
+    ]
+   }
+  },
+  "trig-alert": {
+   "file": "trig-alert.webp",
+   "route": "/events/0mqA2kb67pl",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "title": [
+     852,
+     146.5,
+     518,
+     42
+    ],
+    "body": [
+     311,
+     318,
+     1058,
+     252
+    ],
+    "who": [
+     310,
+     619.5,
+     236,
+     86.5
+    ],
+    "submit": [
+     1233.8,
+     739,
+     136.2,
+     38
+    ]
+   }
+  },
+  "hook-form": {
+   "file": "hook-form.webp",
+   "route": "/events/hooks/new",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "name": [
+     314,
+     176.5,
+     1052,
+     42
+    ],
+    "hook": [
+     667.3,
+     287,
+     345.3,
+     96
+    ],
+    "secret": [
+     314,
+     514.5,
+     506,
+     42
+    ],
+    "projects": [
+     314,
+     637.5,
+     506,
+     42
+    ],
+    "created": [
+     1110,
+     490.5,
+     256,
+     42
+    ],
+    "unresolved": [
+     1110,
+     557.5,
+     256,
+     42
+    ]
+   }
+  },
+  "hook-routes": {
+   "file": "hook-routes.webp",
+   "route": "/events/hooks/new",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "resolved": [
+     1110,
+     190.5,
+     256,
+     42
+    ],
+    "archived": [
+     1110,
+     257.5,
+     256,
+     42
+    ],
+    "critical": [
+     1110,
+     458.5,
+     256,
+     42
+    ],
+    "submit": [
+     1177.1,
+     738.5,
+     192.9,
+     38
+    ],
+    "created": [
+     1110,
+     -10.5,
+     256,
+     42
+    ]
+   }
+  },
+  "hook-url": {
+   "file": "hook-url.webp",
+   "route": "/events/hooks/0mqAvsTgWvt",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "url": [
+     306,
+     174,
+     802,
+     38
+    ],
+    "copy": [
+     1116,
+     174,
+     106.8,
+     38
+    ],
+    "rotate": [
+     1230.8,
+     174,
+     143.2,
+     38
+    ],
+    "once": [
+     306,
+     220,
+     1068,
+     34
+    ],
+    "routes": [
+     848,
+     304,
+     526,
+     82.5
+    ]
+   }
+  },
+  "fix-board": {
+   "file": "fix-board.webp",
+   "route": "/workspaces/0mqA2kRRlPZ",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "card": [
+     305,
+     271.5,
+     319,
+     21.1
+    ],
+    "toast": [
+     1014,
+     650,
+     404,
+     138
+    ]
+   }
+  },
+  "fix-task": {
+   "file": "fix-task.webp",
+   "route": "/workspaces/0mqA2kRRlPZ/tasks/0mqEE52nbQj",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "title": [
+     311,
+     41,
+     450.8,
+     30
+    ],
+    "payload": [
+     676,
+     212.6,
+     712,
+     107.2
+    ],
+    "faq": [
+     676,
+     426.9,
+     712,
+     42.9
+    ]
+   }
+  },
+  "fix-root": {
+   "file": "fix-root.webp",
+   "route": "/workspaces/0mqA2kRRlPZ/tasks/0mqEE52nbQj",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "frames": [
+     673,
+     303.1,
+     718,
+     109.8
+    ],
+    "cause": [
+     673,
+     250.5,
+     718,
+     42.9
+    ]
+   }
+  },
+  "fix-test": {
+   "file": "fix-test.webp",
+   "route": "/workspaces/0mqA2kRRlPZ/tasks/0mqEE52nbQj",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "test": [
+     673,
+     293.7,
+     694,
+     131.3
+    ],
+    "intro": [
+     673,
+     262.5,
+     694,
+     21.4
+    ]
+   }
+  },
+  "fix-ask": {
+   "file": "fix-ask.webp",
+   "route": "/workspaces/0mqA2kRRlPZ/tasks/0mqEE52nbQj",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "card": [
+     0,
+     0,
+     1440,
+     810
+    ],
+    "cmd": [
+     686,
+     406.4,
+     668,
+     71
+    ],
+    "allow": [
+     686,
+     498.4,
+     100,
+     29
+    ],
+    "deny": [
+     894,
+     498.4,
+     54,
+     29
+    ]
+   }
+  },
+  "fix-allowed": {
+   "file": "fix-allowed.webp",
+   "route": "/workspaces/0mqA2kRRlPZ/tasks/0mqEE52nbQj",
+   "width": 4320,
+   "height": 2430,
+   "regions": {}
+  },
+  "fix-pr": {
+   "file": "fix-pr.webp",
+   "route": "/workspaces/0mqA2kRRlPZ/tasks/0mqEE52nbQj",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "pr": [
+     673,
+     437.9,
+     694,
+     21.4
+    ],
+    "sentry": [
+     673,
+     -325.5,
+     694,
+     42.9
+    ],
+    "done": [
+     289,
+     385.5,
+     136,
+     15
+    ]
+   }
+  },
+  "reg-task": {
+   "file": "reg-task.webp",
+   "route": "/workspaces/0mqA2kRRlPZ/tasks/0mqEOeTjKuz",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "payload": [
+     676,
+     212.6,
+     712,
+     107.2
+    ]
+   }
+  },
+  "reg-reply": {
+   "file": "reg-reply.webp",
+   "route": "/workspaces/0mqA2kRRlPZ/tasks/0mqEOeTjKuz",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "frames": [
+     673,
+     281.7,
+     718,
+     88.4
+    ],
+    "nopr": [
+     673,
+     472.7,
+     718,
+     42.9
+    ]
+   }
+  },
+  "alert-board": {
+   "file": "alert-board.webp",
+   "route": "/workspaces/0mqA2kRRlPZ",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "toast": [
+     1014,
+     650,
+     404,
+     138
+    ]
+   }
+  },
+  "alert-task": {
+   "file": "alert-task.webp",
+   "route": "/workspaces/0mqA2kRRlPZ/tasks/0mqERLzu417",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "alert": [
+     676,
+     184,
+     712,
+     21.4
+    ],
+    "dig": [
+     676,
+     477,
+     712,
+     21.4
+    ]
+   }
+  },
+  "log-list": {
+   "file": "log-list.webp",
+   "route": "/events/hooks/0mqAvsTgWvt",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "d0": [
+     306,
+     455.5,
+     1068,
+     36
+    ],
+    "d1": [
+     306,
+     503.5,
+     1068,
+     36
+    ],
+    "d2": [
+     306,
+     551.5,
+     1068,
+     36
+    ],
+    "d3": [
+     306,
+     599.5,
+     1068,
+     36
+    ],
+    "d4": [
+     306,
+     647.5,
+     1068,
+     36
+    ]
+   }
+  },
+  "alert-task-2": {
+   "file": "alert-task-2.webp",
+   "route": "/workspaces/0mqA2kRRlPZ/tasks/0mqERLzu417",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "dig": [
+     676,
+     303,
+     712,
+     21.4
+    ],
+    "list": [
+     676,
+     331.5,
+     712,
+     92.3
+    ]
+   }
+  },
+  "ws-notify": {
+   "file": "ws-notify.webp",
+   "route": "/workspaces/0mqA2kRRlPZ/settings",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "push": [
+     842,
+     485,
+     140,
+     38
+    ],
+    "created": [
+     613,
+     195,
+     78,
+     16
+    ]
+   }
+  }
+ },
+ "viewport": {
+  "width": 1440,
+  "height": 810
+ },
+ "scale": 3
+}
