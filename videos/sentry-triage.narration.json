@@ -1,0 +1,193 @@
+{
+  "captions": {
+    "Agent R Q": "AgentRQ",
+    "error triage": "error-triage",
+    "sentry issue created": "sentry_issue_created",
+    "sentry metric alert critical": "sentry_metric_alert_critical",
+    "issue created": "issue.created",
+    "issue unresolved": "issue.unresolved",
+    "metric alert critical": "metric_alert.critical",
+    "storefront API": "storefront-api",
+    "four F two": "4F2",
+    "three K nine": "3K9",
+    "gift card dot go": "giftcard.go",
+    "F A Q": "FAQ"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "min": 9,
+      "text": "At two in the morning, checkout starts to panic. Sentry groups a new issue, and by lunch it has thirty seven events. Nobody has opened it."
+    },
+    {
+      "id": "pain",
+      "min": 9,
+      "text": "Every issue needs the same hour. Open the stack trace, find the frame, read the code, write the fix. And the one alert that really matters pages someone half awake."
+    },
+    {
+      "id": "promise",
+      "min": 11,
+      "text": "So give that hour to an agent, and keep the page for yourself. New Sentry issues go to an agent that finds the frame, proves the bug with a test, and opens a fix pull request when you say yes. Critical alerts come straight to you."
+    },
+    {
+      "id": "trig-pain",
+      "min": 7,
+      "text": "Pasting stack traces into a chat window is not a process. Give errors a workspace of their own."
+    },
+    {
+      "id": "trig-ws",
+      "min": 9,
+      "text": "Make a workspace called error triage, in the checkout of storefront API, your Go checkout service. Leave YOLO mode off."
+    },
+    {
+      "id": "trig-event",
+      "min": 9,
+      "text": "In Events, add an event called sentry issue created. Give it a trigger for error triage, titled Triage, then the event's subject."
+    },
+    {
+      "id": "trig-steps",
+      "min": 11,
+      "text": "The instructions are the agent's playbook. Fetch the stack trace from Sentry's API, find the frame, and write a failing test. Fix it on a branch, and open a pull request that says Fixes, then the issue's short id."
+    },
+    {
+      "id": "trig-agent",
+      "min": 8,
+      "text": "Who works on it: the agent, with YOLO mode off. So every push and every pull request waits for you."
+    },
+    {
+      "id": "trig-alert",
+      "min": 9,
+      "text": "Then make a second event, sentry metric alert critical. Its trigger is titled Paged, and its instructions say where to look first."
+    },
+    {
+      "id": "trig-human",
+      "min": 9,
+      "text": "This time, who works on it is Human. The task is yours, the agent never sees it, and with push on, your phone buzzes."
+    },
+    {
+      "id": "conn-pain",
+      "min": 7,
+      "text": "Sentry needs one address to call, and a way to prove that the caller really is Sentry."
+    },
+    {
+      "id": "conn-new",
+      "min": 8,
+      "text": "In Events, open Hooks, and add a registration with the built in sentry hook."
+    },
+    {
+      "id": "conn-secret",
+      "min": 10,
+      "text": "Paste the client secret of your Sentry integration. Sentry makes it, so there is no generate button. Then limit it to the storefront API project."
+    },
+    {
+      "id": "conn-routes",
+      "min": 9,
+      "text": "Route issue created and issue unresolved to the agent's event. A new issue and a comeback both deserve a look."
+    },
+    {
+      "id": "conn-skip",
+      "min": 9,
+      "text": "Leave resolved and archived not routed, and send metric alert critical to your own event. Then create it."
+    },
+    {
+      "id": "conn-url",
+      "min": 11,
+      "text": "Copy the payload URL into your Sentry integration. It is shown only once. Tick issue webhooks, and add the integration to your alert's critical action."
+    },
+    {
+      "id": "fix-pain",
+      "min": 6,
+      "text": "A stack trace in an inbox fixes nothing. Somebody has to read it."
+    },
+    {
+      "id": "fix-task",
+      "min": 10,
+      "text": "A customer types a gift card code that doesn't exist, and checkout panics. Sentry groups issue four F two, and a task lands in error triage at once."
+    },
+    {
+      "id": "fix-payload",
+      "min": 9,
+      "text": "It carries what Sentry sent: the title, the culprit, the level, thirty seven events and the link. The issue id is in the F A Q."
+    },
+    {
+      "id": "fix-root",
+      "min": 11,
+      "text": "The agent pulls the latest event from Sentry and replies before it touches any code. The frame is gift card dot go, line eighty eight. Since one commit, an unknown code returns no card and no error."
+    },
+    {
+      "id": "fix-test",
+      "min": 8,
+      "text": "Then it writes a test that fails the way production does, on a fix branch. Proof first, then the fix."
+    },
+    {
+      "id": "fix-ask",
+      "min": 9,
+      "text": "The fix passes go test. Now it asks to open the pull request, and shows the whole command, Fixes four F two included."
+    },
+    {
+      "id": "fix-allow",
+      "min": 6,
+      "text": "You read it, and click Allow Once."
+    },
+    {
+      "id": "fix-pr",
+      "min": 9,
+      "text": "The pull request is open. Sentry's GitHub integration links it to the issue, and the agent moves its task to done."
+    },
+    {
+      "id": "reg-pain",
+      "min": 7,
+      "text": "Some errors are not in your code. A pull request that hides someone else's outage makes it worse."
+    },
+    {
+      "id": "reg-task",
+      "min": 9,
+      "text": "Issue three K nine, an inventory timeout resolved last week, comes back. Sentry sends unresolved, and the same trigger gives the agent a regression."
+    },
+    {
+      "id": "reg-reply",
+      "min": 11,
+      "text": "The frame is the inventory client. The earlier fix still holds, but the inventory service got slow after its own deploy. So the agent opens no pull request, names the rollback, and leaves the task for you."
+    },
+    {
+      "id": "reg-alert",
+      "min": 10,
+      "text": "Those timeouts push checkout's error rate to four point eight percent. The metric alert goes critical, and a Paged task lands, marked Human."
+    },
+    {
+      "id": "reg-human",
+      "min": 8,
+      "text": "It holds the alert, and points you to the agent's diagnosis. You start at a decision, not at minute zero."
+    },
+    {
+      "id": "log-pain",
+      "min": 6,
+      "text": "When a task never shows up, you need to know why."
+    },
+    {
+      "id": "log-list",
+      "min": 10,
+      "text": "The registration lists every request Sentry sent, newest first. The new issue, the critical alert and the regression each made a task."
+    },
+    {
+      "id": "log-dup",
+      "min": 9,
+      "text": "The same request sent twice is marked Duplicate, by Sentry's request ID. A wrong secret is Rejected for its signature."
+    },
+    {
+      "id": "log-quiet",
+      "min": 9,
+      "text": "Resolved issues, archived ones and other projects make no task and leave no row. Nothing is routed, so nothing fires."
+    },
+    {
+      "id": "recap",
+      "min": 12,
+      "text": "New issues become fix pull requests. Problems outside your code become a diagnosis. Critical alerts become your task. The agent does the hour of reading, and you only say yes."
+    },
+    {
+      "id": "cta",
+      "min": 9,
+      "text": "Which Sentry issue would you hand an agent first? Tell us in the comments. Agent R Q dot com."
+    }
+  ]
+}
