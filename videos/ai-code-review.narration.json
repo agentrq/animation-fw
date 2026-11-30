@@ -1,0 +1,228 @@
+{
+ "captions": {
+  "Agent R Q": "AgentRQ",
+  "pr dot review underscore requested": "pr.review_requested",
+  "review underscore requested": "review_requested",
+  "pr dot labeled": "pr.labeled",
+  "acme slash shop": "acme/shop",
+  "application slash json": "application/json",
+  "G H": "gh",
+  "t dot Parallel": "t.Parallel()",
+  "review exceptions dot md": "review-exceptions.md",
+  "two forty five": "#245",
+  "two forty eight": "#248",
+  "F A Q": "FAQ"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "min": 9,
+   "text": "Your pull request opens at ten in the morning. The first review comes the next afternoon, and half of it is things a machine could have caught."
+  },
+  {
+   "id": "pain",
+   "min": 7,
+   "text": "A missing test. A balance that can go negative. Two writes that should be one transaction. You waited a day for that."
+  },
+  {
+   "id": "promise",
+   "min": 6,
+   "text": "Add one label to a pull request, and an Agent R Q agent checks it out, runs the tests and hands you a ranked review. One click posts it."
+  },
+  {
+   "id": "skill-pain",
+   "min": 7,
+   "text": "Every reviewer checks something different, and a review bot forgets what the team agreed on."
+  },
+  {
+   "id": "skill-ask",
+   "min": 6,
+   "text": "Start by asking the agent. Give reviewer a task: save this playbook as the skill code-review."
+  },
+  {
+   "id": "skill-saved",
+   "min": 6,
+   "text": "The agent saves it and replies. The skill now lives in your account, not in one laptop's folder."
+  },
+  {
+   "id": "skill-page",
+   "min": 6,
+   "text": "Open Settings, then Skills, then code-review. Available to agents is on, and reviewer is ticked under Workspaces."
+  },
+  {
+   "id": "skill-steps",
+   "min": 6,
+   "text": "Every review follows these steps: load memory, check out, run the tests, rank each finding, and post nothing before you say so."
+  },
+  {
+   "id": "ws-mission",
+   "min": 6,
+   "text": "The reviewer workspace works in its own clone of the repository, and its mission is the checklist, in order."
+  },
+  {
+   "id": "ws-yolo",
+   "min": 6,
+   "text": "In Automations, leave YOLO mode off, so the agent asks before every command you haven't allowed."
+  },
+  {
+   "id": "ev-pain",
+   "min": 7,
+   "text": "Polling GitHub means one more service to run, and one more thing that breaks at night."
+  },
+  {
+   "id": "ev-new",
+   "min": 6,
+   "text": "Instead, open Events and click New Event. Name it review underscore requested, and say what it carries."
+  },
+  {
+   "id": "ev-trigger",
+   "min": 6,
+   "text": "On the event's page, click Add Trigger. Pick reviewer as the workspace. The task's title is Review, then the event subject."
+  },
+  {
+   "id": "ev-body",
+   "min": 6,
+   "text": "The instructions start with the payload and the F A Q, which bring in what GitHub sent. Then: load the code-review skill, and post nothing until I click."
+  },
+  {
+   "id": "ev-yolo",
+   "min": 6,
+   "text": "Keep YOLO mode off on the trigger too, and save it."
+  },
+  {
+   "id": "gh-pain",
+   "min": 7,
+   "text": "A webhook that fires on every label and every branch fills the board with work nobody asked for."
+  },
+  {
+   "id": "gh-new",
+   "min": 6,
+   "text": "Open Events, then Hooks, and click New registration. Name it, and pick the built-in github hook."
+  },
+  {
+   "id": "gh-secret",
+   "min": 6,
+   "text": "Click Generate for a webhook secret, then Copy. GitHub needs the same value."
+  },
+  {
+   "id": "gh-filter",
+   "min": 6,
+   "text": "Branches is main: the branch a pull request merges into. Repositories is acme slash shop. Labels is agent-review, so any other label fires nothing."
+  },
+  {
+   "id": "gh-routes",
+   "min": 6,
+   "text": "Under Routes, send pr dot labeled to review underscore requested. Leave pr dot review underscore requested not routed: it would fire for every review anyone asks for."
+  },
+  {
+   "id": "gh-url",
+   "min": 6,
+   "text": "Click Create Registration, and copy the payload URL. It is shown only this once. Rotate Token makes a new one."
+  },
+  {
+   "id": "gh-github",
+   "min": 6,
+   "text": "In GitHub, add a webhook with that URL, content type application slash json, the same secret, and Pull requests only. Then add the agent-review label."
+  },
+  {
+   "id": "run-pain",
+   "min": 6,
+   "text": "Now, the part you used to wait a day for."
+  },
+  {
+   "id": "run-label",
+   "min": 6,
+   "text": "Priya labels pull request two forty five: pay part of an order with a gift card. A task lands in reviewer at once, named after the pull request."
+  },
+  {
+   "id": "run-payload",
+   "min": 6,
+   "text": "Its description holds what GitHub sent: the number, the author, the label, the branches and the link."
+  },
+  {
+   "id": "run-pick",
+   "min": 6,
+   "text": "The agent picks it up, checks the branch out, runs go test, and reads the diff."
+  },
+  {
+   "id": "run-card",
+   "min": 6,
+   "text": "It replies with a card. Three findings, ranked: one critical, one major, one minor. And the tests pass."
+  },
+  {
+   "id": "run-critical",
+   "min": 6,
+   "text": "The critical one: the gift card's balance check and its debit run outside a transaction. So two checkouts at once can spend the same fifty dollars."
+  },
+  {
+   "id": "run-post",
+   "min": 6,
+   "text": "Nothing has touched GitHub yet. Click Post review. Or Skip, to post nothing at all."
+  },
+  {
+   "id": "run-perm",
+   "min": 6,
+   "text": "The agent writes the review file and asks to run G H api with it. You see the exact command. Click Allow Once."
+  },
+  {
+   "id": "run-done",
+   "min": 6,
+   "text": "The review is on GitHub: one comment review, with each finding on its own line. And the task moves to completed."
+  },
+  {
+   "id": "mem-pain",
+   "min": 6,
+   "text": "A reviewer that repeats the same wrong comment on every pull request gets muted."
+  },
+  {
+   "id": "mem-reply",
+   "min": 6,
+   "text": "Priya disagrees with the minor one: the tests share one Postgres database, so t dot Parallel makes them flaky. Reply in the task, even though it's done."
+  },
+  {
+   "id": "mem-saved",
+   "min": 6,
+   "text": "Your reply reopens the task. The agent saves the rule to memory as review exceptions dot md, and completes it again."
+  },
+  {
+   "id": "mem-tab",
+   "min": 6,
+   "text": "Open Settings, then Memories, to read it: the rule, why, and who said it."
+  },
+  {
+   "id": "mem-next",
+   "min": 6,
+   "text": "Lee labels pull request two forty eight. This time there's one finding, and it's real. And one line says what it left out, and which memory said so."
+  },
+  {
+   "id": "ctl-pain",
+   "min": 6,
+   "text": "An agent that can post to GitHub should never surprise you."
+  },
+  {
+   "id": "ctl-deliv",
+   "min": 6,
+   "text": "Every delivery is listed. The label on two forty five became a task. A redelivery is marked Duplicate, and fires nothing. A wrong secret is Rejected."
+  },
+  {
+   "id": "ctl-rule",
+   "min": 6,
+   "text": "On two forty eight, the post was approved with Always Allow. That saved one rule in Automations, G H with a wildcard, which covers every G H command."
+  },
+  {
+   "id": "ctl-delete",
+   "min": 6,
+   "text": "Delete it, and click Update Workspace, to be asked again. And a token that can't push or merge keeps the agent to reviews."
+  },
+  {
+   "id": "recap",
+   "min": 6,
+   "text": "One skill, one event, one hook. Every labeled pull request gets a ranked first review, posted when you say so. And it learns your rules."
+  },
+  {
+   "id": "cta",
+   "min": 8,
+   "text": "What should your review agent check first? Tell us in the comments. Agent R Q dot com."
+  }
+ ]
+}
