@@ -1,0 +1,58 @@
+{
+  "captions": {
+    "Agent R Q": "AgentRQ",
+    "C I fixer": "ci-fixer",
+    "C I failed": "ci_failed",
+    "C I succeeded": "ci_succeeded",
+    "C I": "CI",
+    "g h run view": "gh run view",
+    "E two E": "E2E",
+    "F A Q": "FAQ",
+    "J S O N": "JSON",
+    "nine F two": "9f2c4e1",
+    "acme slash shop": "acme/shop"
+  },
+  "lines": [
+    { "id": "hook", "min": 8, "text": "Main goes red at six in the evening. The person who merged has gone home, and nobody opens the failed run until morning." },
+    { "id": "pain", "min": 9, "text": "Every pull request waits on a green main. Someone has to dig through the log, find the commit that broke it, and write the fix." },
+    { "id": "promise", "min": 11, "text": "So give that first hour to an agent. When a GitHub Actions run on main fails, an agent reads the log, fixes it on a branch, and opens a pull request when you say yes." },
+
+    { "id": "trig-pain", "min": 7, "text": "A red build in a chat channel is everybody's problem, so it is nobody's. Give it a workspace." },
+    { "id": "trig-ws", "min": 10, "text": "Make a workspace called C I fixer, in your repository's checkout. Its mission says: keep main green, and never push to main." },
+    { "id": "trig-yolo", "min": 7, "text": "In Automations, leave YOLO mode off. Then every push and every pull request waits for you." },
+    { "id": "trig-event", "min": 8, "text": "Open Events, click New Event, and name it C I failed. Then add a trigger for C I fixer." },
+    { "id": "trig-title", "min": 8, "text": "Its title is Fix main, then the event's subject. So every red run gets its own task, named after the run." },
+    { "id": "trig-steps", "min": 12, "text": "The instructions are the playbook. Read the failing log with g h run view. Decide whether it is flaky or real. Fix a real one on a new branch, run the job's command, and open a pull request." },
+    { "id": "trig-agent", "min": 8, "text": "The agent works on it, YOLO mode stays off, and nothing fires when it is done. Save the trigger." },
+
+    { "id": "conn-pain", "min": 7, "text": "GitHub needs one address to call, and a way to prove that the caller really is GitHub." },
+    { "id": "conn-new", "min": 8, "text": "In Events, open Hooks, click New registration, and pick the built in github hook." },
+    { "id": "conn-secret", "min": 8, "text": "Click Generate for a webhook secret, then Copy. GitHub signs every request with it." },
+    { "id": "conn-filter", "min": 9, "text": "Type main under Branches, and acme slash shop under Repositories. Runs on other branches never become tasks." },
+    { "id": "conn-routes", "min": 10, "text": "Under Routes, send C I failed to your event. C I succeeded can close the loop later. Leave the rest not routed, and create it." },
+    { "id": "conn-url", "min": 12, "text": "Copy the payload URL. It is shown only this once. In GitHub's webhook settings, paste it, choose application J S O N, paste the secret, and tick Workflow runs." },
+
+    { "id": "fix-pain", "min": 6, "text": "A red badge on main fixes nothing. Somebody has to read the log." },
+    { "id": "fix-task", "min": 9, "text": "Lee merges a coupon change, and C I fails on main. GitHub calls the hook, and a task lands in C I fixer at once." },
+    { "id": "fix-payload", "min": 9, "text": "It carries what GitHub sent: the workflow, the branch, the commit and the run link. The F A Q says where the logs are." },
+    { "id": "fix-diag", "min": 12, "text": "The agent reads the failing log and replies before it touches any code. Two coupon tests are a cent off. Commit nine F two broke it, and it fails locally too, so it is real." },
+    { "id": "fix-branch", "min": 9, "text": "It fixes it on a branch, adds a test so it cannot come back, and runs go test until it passes." },
+    { "id": "fix-ask", "min": 9, "text": "Then it asks before it pushes, and again before it opens the pull request, with the exact command." },
+    { "id": "fix-allow", "min": 8, "text": "You read it, and click Allow Once. Not Always Allow, so the next push asks again." },
+    { "id": "fix-pr", "min": 10, "text": "The pull request is open, with Lee as the reviewer. The task stays open, because a pull request is not a green main." },
+
+    { "id": "flaky-pain", "min": 6, "text": "Not every red run is a bug. A flaky test does not need a fix branch." },
+    { "id": "flaky-task", "min": 9, "text": "Later, the E two E workflow times out on main. A timeout counts as a failure, so C I fixer gets a second task." },
+    { "id": "flaky-why", "min": 12, "text": "The agent says why it is flaky. The same commit passed this spec before, it passes five times out of five locally, and the wait was on a payment sandbox." },
+    { "id": "flaky-rerun", "min": 9, "text": "So no branch. It re-runs the failed job, links the new attempt, and completes the task." },
+
+    { "id": "log-pain", "min": 7, "text": "A fix is done when main is green. And you should know what became of every run." },
+    { "id": "log-green", "min": 11, "text": "After the pull request merges, C I passes on main. C I succeeded fires, and the agent closes the fix task itself: main is green again." },
+    { "id": "log-list", "min": 9, "text": "The registration lists every request GitHub sent, newest first. Each red run on main made one task." },
+    { "id": "log-dup", "min": 11, "text": "GitHub's Redeliver sends the same delivery again, and it is marked Duplicate. A webhook left on the form content type is Rejected, with the reason." },
+    { "id": "log-board", "min": 7, "text": "On the board, two failures and two green runs, all done." },
+
+    { "id": "recap", "min": 12, "text": "Red runs on main become a diagnosis and a pull request. Flaky ones get a re-run. Green runs close the loop. The agent does the first hour, and you only approve." },
+    { "id": "cta", "min": 9, "text": "Which red build would you hand an agent first? Tell us in the comments. Agent R Q dot com." }
+  ]
+}
