@@ -140,11 +140,14 @@ three events and triggers, a GitHub push hook fires code_changed, release-scout 
 post and an X thread follow, posted only after Allow Once),
 `videos/sentry-triage.js` (about 6.5 minutes, Sentry errors triaged by an agent: a Sentry hook routes new and
 regressed issues to an agent that finds the root cause and opens a fix pull request after Allow Once, while critical
-alerts become a Human task, and every delivery is logged) and
+alerts become a Human task, and every delivery is logged),
 `videos/agent-team.js` (about 6.5 minutes, a planner, builder and reviewer team: the supervisor creates the three
 workspaces with their events and triggers, each works in its own git worktree, the builder spins up a fork per plan
 item, the reviewer passes one and sends one back, and you merge each fork into the builder, with the worktree terminal
-drawn)
+drawn) and
+`videos/long-refactor-phone.js` (about 7.5 minutes, a long refactor on a dev box: a Pano plan split into batch
+tasks, Always Allow rules for safe commands, and every push approved from a phone, shot in a phone-sized browser and
+framed on a drawn handset)
 are the examples: each
 chapter opens on a pain in the house style, then shows the fix on screenshots of the real app. The pieces they share
 are in `videos/house.js`: the pain card (kicker, headline, a line under it, art on the right), the logo, the ground, and
