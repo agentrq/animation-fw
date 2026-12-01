@@ -85,7 +85,7 @@ function artBadge(s, at) {
 }
 
 // Flaky or real.
-function artFlaky(s, at) {
+export function artFlaky(s, at) {
   const RUNS = [['attempt 1', 'timed out', C.blocked, C.text], ['attempt 2', 'passed', GREEN, C.ink]];
   return g({},
     from(s, term(s, { x: ARTX, y: 60, w: 520, h: 96, title: 'E2E · CHECKOUT.SPEC.TS', color: C.text, lines: [['Timed out 30000ms waiting for', C.dim], ['"Order confirmed"', C.text]] }), at('flaky-pain', 0.8)),
@@ -94,7 +94,7 @@ function artFlaky(s, at) {
 }
 
 // What became of every run.
-function artMissing(s, at) {
+export function artMissing(s, at) {
   return g({},
     from(s, bubbleLine(s, { x: ARTX, y: 80, w: 470, text: 'Is main green again? Did it run?', you: true }), at('log-pain', 1.0)),
     from(s, tagChip(s, 'the fix task closes itself', { x: ARTX + 60, y: 200, fill: GREEN }), at('log-pain', 2.6)),
