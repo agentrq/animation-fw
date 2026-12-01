@@ -1,0 +1,18 @@
+{
+  "captions": {
+    "Agent R Q": "AgentRQ",
+    "three K nine": "3K9"
+  },
+  "lines": [
+    { "id": "hook", "min": 7, "text": "An alert pages you at three in the morning. You open the laptop and start from zero. And the bug isn't even in your code." },
+    { "id": "promise", "min": 8, "text": "So let an agent read every Sentry issue first. Real bugs get a fix after your yes. Critical alerts come straight to you." },
+    { "id": "back", "min": 7, "text": "Issue three K nine, an inventory timeout resolved last week, comes back. Sentry sends unresolved, and the agent gets a regression." },
+    { "id": "frames", "min": 6, "text": "It reads the frames: the inventory client. The old fix still holds." },
+    { "id": "cause", "min": 7, "text": "The inventory service got slow after its own deploy. So the agent opens no pull request. It names the rollback, and leaves the call to you." },
+    { "id": "human", "min": 7, "text": "A second trigger catches the critical metric alert. Who works on it: Human. The agent never sees it." },
+    { "id": "push", "min": 4, "text": "With push on, your phone buzzes." },
+    { "id": "paged", "min": 7, "text": "Checkout errors hit four point eight percent. A Paged task lands, marked Human." },
+    { "id": "head", "min": 7, "text": "It points you to the agent's diagnosis first. You start at a decision, not at minute zero." },
+    { "id": "cta", "min": 8, "text": "The agent does the reading. You make the call. Which alerts should page you, and which should go to an agent? Tell us in the comments, and try it at Agent R Q dot com." }
+  ]
+}

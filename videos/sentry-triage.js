@@ -85,7 +85,7 @@ function artInbox(s, at) {
 }
 
 // The bug is in someone else's service.
-function artOutage(s, at) {
+export function artOutage(s, at) {
   return g({},
     from(s, term(s, { x: ARTX, y: 60, w: 500, h: 120, title: 'WHERE IT BROKE', color: C.text, lines: [['storefront-api   fix from #471 holds', GREEN], ['inventory-svc    v3.18.0, slow', C.blocked]] }), at('reg-pain', 0.8)),
     from(s, tagChip(s, 'a longer timeout? worse', { x: ARTX + 60, y: 220, fill: C.blocked, color: C.text }), at('reg-pain', 3.4)),
