@@ -85,7 +85,8 @@ for (const [name, line, chip, shots = name] of [['teams-collaboration', 'memory-
   ['sentry-triage-fix', 'root', '03 / ROOT CAUSE', 'sentry-triage'], ['sentry-triage-paged', 'paged', '03 / PAGED, TO YOU', 'sentry-triage'],
   ['agent-team-parallel', 'fan-spin', '03 / SPIN UP EACH ONE', 'agent-team'], ['agent-team-review', 'rev-bug', '02 / CHANGES REQUESTED', 'agent-team'],
   ['long-refactor-phone-tap', 'phone-card', '03 / FROM YOUR PHONE', 'long-refactor-phone'], ['long-refactor-phone-plan', 'steer-ack', '03 / IT TICKS ITSELF', 'long-refactor-phone'],
-  ['red-main-build-fix', 'diag', '02 / THE DIAGNOSIS', 'red-main-build'], ['red-main-build-flaky', 'why', '03 / FLAKY: A RE-RUN', 'red-main-build']]) {
+  ['red-main-build-fix', 'diag', '02 / THE DIAGNOSIS', 'red-main-build'], ['red-main-build-flaky', 'why', '03 / FLAKY: A RE-RUN', 'red-main-build'],
+  ['weekly-deps-monday', 'run-tests', '02 / EVERY MONDAY', 'weekly-deps'], ['weekly-deps-majors', 'maj-card', '01 / MAJORS ON A CARD', 'weekly-deps']]) {
   test(`${name} short builds vertical, on the long video's screens`, async () => {
     // A short's beats are tight, and its looks are timed into the pause after each line:
     // the voice runs a beat 1.1-1.3 times its line. So 11 s beats over 8 s lines (the

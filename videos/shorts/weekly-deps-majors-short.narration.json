@@ -1,0 +1,24 @@
+{
+  "captions": {
+    "Agent R Q": "AgentRQ",
+    "E S lint nine": "eslint 9",
+    "E S lint": "eslint",
+    "Try E S lint nine": "Try eslint 9",
+    "Upgrade E S lint to nine": "Upgrade eslint to 9"
+  },
+  "lines": [
+    { "id": "hook", "min": 8, "text": "A major version breaks things. Upgrade it blind on a Monday, and your week is gone. Put it off, and it waits for you, getting worse." },
+    { "id": "promise", "min": 8, "text": "So let the agent upgrade the safe ones, and hand you the majors. Each one you pick gets a fork of its own." },
+    { "id": "run-start", "min": 7, "text": "Every Monday at nine, the agent checks what is behind. Fourteen packages: eleven patch or minor, and three major." },
+    { "id": "maj-card", "min": 8, "text": "It upgrades the eleven in one pull request. The three majors go on a card, with the current and the latest version." },
+    { "id": "maj-eslint", "min": 8, "text": "Each row says what breaks. E S lint nine reads only the flat config. It runs on developer machines only, so it makes a good first major." },
+    { "id": "maj-try", "min": 4, "text": "Click Try E S lint nine." },
+    { "id": "maj-task", "min": 7, "text": "Your click arrives as your reply. The agent makes a task, Upgrade E S lint to nine, with the migration steps." },
+    { "id": "fork-hover", "min": 7, "text": "A two day migration would block next Monday's run. So hover over the task, and click the bolt." },
+    { "id": "fork-pop", "min": 6, "text": "Spin up names the fork after the task, and starts an agent on your machine." },
+    { "id": "fork-work", "min": 7, "text": "The fork works in its own git worktree, on its own branch. The weekly checkout stays free." },
+    { "id": "fork-pr", "min": 6, "text": "After your Allow Once, it opens a pull request for E S lint nine alone." },
+    { "id": "fork-merge", "min": 6, "text": "When that is merged, right click the fork, and merge it back." },
+    { "id": "cta", "min": 9, "text": "Majors you pick, each in a fork of its own. Which major upgrade do you keep putting off? Tell us in the comments, and try it at Agent R Q dot com." }
+  ]
+}

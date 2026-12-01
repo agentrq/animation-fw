@@ -93,7 +93,7 @@ function artPush(s, at) {
 }
 
 // A major is a decision.
-function artMajor(s, at) {
+export function artMajor(s, at) {
   return g({},
     from(s, term(s, { x: ARTX, y: 60, w: 500, h: 120, title: 'NPM OUTDATED · MAJOR', color: C.ask, lines: [['eslint       8.57.1  9.39.1', C.text], ['tailwindcss  3.4.17  4.1.17', C.text]] }), at('maj-pain', 0.9)),
     from(s, tagChip(s, 'breaks things', { x: ARTX + 40, y: 210, fill: C.blocked, color: C.text }), at('maj-pain', 2.0)),
