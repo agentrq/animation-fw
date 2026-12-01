@@ -1,0 +1,17 @@
+{
+  "captions": {
+    "Agent R Q": "AgentRQ",
+    "code changed": "code_changed"
+  },
+  "lines": [
+    { "id": "hook", "min": 7, "text": "Your agent wrote the redeem step, read its own code, and approved it. Now a gift card bigger than the order makes the total negative." },
+    { "id": "promise", "min": 6, "text": "So give it a second pair of eyes. A reviewer agent reads every change, and only you merge." },
+    { "id": "rev-task", "min": 8, "text": "When a builder finishes, it fires code changed, and the reviewer gets a task. It names the branch, and where to look first." },
+    { "id": "rev-pass", "min": 7, "text": "The reviewer checks out the branch in its own worktree. It runs the tests, and the checkout field passes." },
+    { "id": "rev-bug", "min": 8, "text": "The redeem step does not. A card worth more than the order makes the total negative. So it asks for changes, with a numbered list." },
+    { "id": "rev-move", "min": 8, "text": "The fix lands in builder. Right click it and choose Move Task. Pick the fork that wrote the branch, and click Move." },
+    { "id": "merge-task", "min": 7, "text": "When a review passes, you get a task in planner. It is marked Human, with the branch and the commit." },
+    { "id": "merge-fork", "min": 8, "text": "Merge the branch your usual way. Then merge the fork into builder. Its agent stops, its folder goes, and the git branch stays." },
+    { "id": "cta", "min": 8, "text": "No agent grades its own work, and nothing reaches main without you. Who reviews your agents' code today? Tell us in the comments, and try it at Agent R Q dot com." }
+  ]
+}

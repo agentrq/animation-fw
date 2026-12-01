@@ -82,7 +82,8 @@ for (const [name, line, chip, shots = name] of [['teams-collaboration', 'memory-
   ['agent-cards-charts', 'heat-top', '03 / HEATMAP, TABS', 'agent-cards'], ['agent-cards-ask', 'guess', '02 / A FORM', 'agent-cards'], ['agent-cards-live', 'tests', '02 / LIVE', 'agent-cards'],
   ['task-manager-push', 'clear', '03 / ONE BOARD', 'task-manager'], ['task-manager-memory', 'merge', '01 / MEMORY', 'task-manager'], ['task-manager-ask', 'yolo', '04 / ON THE RECORD', 'task-manager'], ['task-manager-team', 'ada', '02 / ONE LESSON', 'task-manager'], ['feature-release-events', 'scout-yes', '05 / YOU APPROVE IT'],
   ['ai-code-review-label', 'run-card', '03 / A RANKED REVIEW', 'ai-code-review'], ['ai-code-review-learns', 'mem-saved', '02 / PUSH BACK ONCE', 'ai-code-review'],
-  ['sentry-triage-fix', 'root', '03 / ROOT CAUSE', 'sentry-triage'], ['sentry-triage-paged', 'paged', '03 / PAGED, TO YOU', 'sentry-triage']]) {
+  ['sentry-triage-fix', 'root', '03 / ROOT CAUSE', 'sentry-triage'], ['sentry-triage-paged', 'paged', '03 / PAGED, TO YOU', 'sentry-triage'],
+  ['agent-team-parallel', 'fan-spin', '03 / SPIN UP EACH ONE', 'agent-team'], ['agent-team-review', 'rev-bug', '02 / CHANGES REQUESTED', 'agent-team']]) {
   test(`${name} short builds vertical, on the long video's screens`, async () => {
     // A short's beats are tight, and its looks are timed into the pause after each line:
     // the voice runs a beat 1.1-1.3 times its line. So 11 s beats over 8 s lines (the

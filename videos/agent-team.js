@@ -79,7 +79,7 @@ function artGlue(s, at) {
 }
 
 // Three tasks queued behind one agent.
-function artQueue(s, at) {
+export function artQueue(s, at) {
   return g({},
     ...['Build gift card model', 'Build gift card redeem', 'Build gift card field'].map((t, i) => from(s, g({},
       el('rect', { x: ARTX, y: 60 + i * 62, width: 460, height: 48, fill: C.panel, stroke: C.line, 'stroke-width': 2, class: 'px' }),
@@ -89,7 +89,7 @@ function artQueue(s, at) {
 }
 
 // The builder reviewing its own change.
-function artSelf(s, at) {
+export function artSelf(s, at) {
   return g({},
     from(s, bubbleLine(s, { x: ARTX, y: 80, w: 420, text: 'I checked my own code: looks great!' }), at('rev-pain', 1.0)),
     from(s, tagChip(s, 'reviewed by: itself', { x: ARTX + 60, y: 200, fill: C.blocked, color: C.text }), at('rev-pain', 2.1)),
@@ -97,7 +97,7 @@ function artSelf(s, at) {
 }
 
 // main, behind a person.
-function artGate(s, at) {
+export function artGate(s, at) {
   return g({},
     from(s, term(s, { x: ARTX, y: 60, w: 460, h: 96, title: 'MAIN', color: C.lit, lines: [['feat/gift-card-ui   reviewed, waiting', C.text], ['merged by: you', GREEN]] }), at('merge-pain', 1.0)),
     from(s, tagChip(s, 'no agent merges to main', { x: ARTX + 80, y: 200, fill: C.ask }), at('merge-pain', 2.4)));
