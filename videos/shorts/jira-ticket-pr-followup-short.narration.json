@@ -1,0 +1,24 @@
+{
+  "captions": {
+    "Agent R Q": "AgentRQ",
+    "at agent": "@agent",
+    "at Agent": "@Agent",
+    "three eighteen": "318",
+    "follow up task": "follow-up task",
+    "every follow up": "every follow-up"
+  },
+  "lines": [
+    { "id": "hook", "min": 8, "text": "The pull request is up. Then a comment lands on the ticket: can you also change the email subject? That usually means a new branch, and a lost thread." },
+    { "id": "promise", "min": 8, "text": "Here, it means one more commit, in the same fork, on the same pull request. And only comments meant for the agent wake it." },
+    { "id": "quiet", "min": 7, "text": "In the Jira hook, ignore the agent's own account. Its own changes never fire." },
+    { "id": "quiet2", "min": 7, "text": "Only a change to the assignee counts. And a comment must say at agent, or carry the agent's id." },
+    { "id": "fu-task", "min": 7, "text": "Priya writes at Agent on the ticket. A follow up task lands in app, with her comment." },
+    { "id": "fu-move", "min": 6, "text": "Triggers land in app, not in the fork. So right click the task, and choose Move Task." },
+    { "id": "fu-pick", "min": 5, "text": "Pick the ticket's fork, and click Move." },
+    { "id": "fu-done", "min": 7, "text": "Same fork, same branch. The agent commits the fix, and it goes into the same pull request, three eighteen." },
+    { "id": "fu-answer", "min": 5, "text": "Then it answers Priya on the ticket, after your Allow Once." },
+    { "id": "end-log", "min": 8, "text": "The hook lists every delivery. Two assignments, the at agent comment, and a wrong secret, rejected. The agent's own changes fired nothing." },
+    { "id": "end-merge", "min": 7, "text": "Once it is merged, right click the fork. Choose Merge into app, and tick Delete the fork's folder." },
+    { "id": "cta", "min": 9, "text": "One ticket, one fork, every follow up on the same branch. What would you ask the agent to change next? Tell us in the comments, and try Agent R Q dot com." }
+  ]
+}
