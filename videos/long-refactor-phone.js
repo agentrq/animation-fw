@@ -67,7 +67,7 @@ function artLid(s, at) {
 }
 
 // One prompt for six hours drifts; batches don't.
-function artBatches(s, at) {
+export function artBatches(s, at) {
   const B = ['checkout and cart · 34 files', 'billing and invoices · 41 files', 'refunds and disputes · 27 files', 'subscriptions · 46 files'];
   return g({},
     from(s, bubbleLine(s, { x: ARTX, y: 60, w: 480, text: 'Migrate all 186 files to pay/v2.', you: true }), at('plan-pain', 0.9)),
@@ -107,7 +107,7 @@ function artWonder(s, at) {
 }
 
 // Six boxes, and nobody ticks them.
-function artTicks(s, at) {
+export function artTicks(s, at) {
   return g({},
     ...[0, 1, 2, 3, 4, 5].map((i) => from(s, g({},
       el('rect', { x: ARTX + i * 70, y: 110, width: 40, height: 40, fill: GREEN, stroke: C.ink, 'stroke-width': 2, class: 'px' }),
