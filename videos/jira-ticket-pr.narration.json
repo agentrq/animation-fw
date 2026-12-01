@@ -1,0 +1,214 @@
+{
+  "captions": {
+    "Agent R Q": "AgentRQ",
+    "shop four twelve": "SHOP-412",
+    "shop four fifteen": "SHOP-415",
+    "ticket assigned": "ticket_assigned",
+    "ticket commented": "ticket_commented",
+    "ticket P R opened": "ticket_pr_opened",
+    "jira issue updated": "jira.issue.updated",
+    "jira comment created": "jira.comment.created",
+    "jira issue sent": "jira.issue.sent",
+    "event subject": "EVENT_SUBJECT",
+    "shop web": "shop-web",
+    "A C L I": "acli",
+    "at agent": "@agent",
+    "at Agent": "@Agent",
+    "dev laptop": "dev-laptop",
+    "three eighteen": "318",
+    "Follow up on": "Follow-up on",
+    "follow up task": "follow-up task"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "min": 9,
+      "text": "Rename a button. Add an optional field. Every sprint has tickets like these, half an hour each, and they sit in To Do for a week."
+    },
+    {
+      "id": "pain",
+      "min": 8,
+      "text": "Nobody wants to pick them up. By the time someone does, the person who asked has stopped asking."
+    },
+    {
+      "id": "promise",
+      "min": 12,
+      "text": "So assign them to an agent, in Jira, the way you would assign a person. Each ticket runs in its own fork, opens a pull request, and moves to In Review after you say yes."
+    },
+    {
+      "id": "set-pain",
+      "min": 7,
+      "text": "First, a home for the tickets: one workspace on your repository."
+    },
+    {
+      "id": "set-ws",
+      "min": 11,
+      "text": "Make a workspace called app. Set its working directory to your checkout of shop web, and leave YOLO mode off. Do not start its own agent: tickets wait there until you spin each one up."
+    },
+    {
+      "id": "set-events",
+      "min": 10,
+      "text": "In Events, click New Event three times. One for ticket assigned, one for ticket commented, and one for ticket P R opened."
+    },
+    {
+      "id": "set-trig",
+      "min": 9,
+      "text": "On ticket assigned, add a trigger. The app workspace gets the task, and its title is just the event subject, so each task is named after its ticket."
+    },
+    {
+      "id": "set-steps",
+      "min": 10,
+      "text": "The instructions are the steps. Make a branch named after the key, run the tests, open a pull request, move the ticket to In Review, and comment the link with A C L I."
+    },
+    {
+      "id": "set-agent",
+      "min": 9,
+      "text": "The agent works on it, with YOLO off, so it asks before anything leaves your machine. When it is done, it fires ticket P R opened."
+    },
+    {
+      "id": "set-others",
+      "min": 10,
+      "text": "The ticket commented event gets a trigger titled Follow up on, then the subject. The ticket P R opened event gets one for a human: your merge task."
+    },
+    {
+      "id": "conn-pain",
+      "min": 7,
+      "text": "Jira sends a webhook for every edit. You want only two of them."
+    },
+    {
+      "id": "conn-new",
+      "min": 8,
+      "text": "In Events, open Hooks, click New registration, and pick the built in jira hook."
+    },
+    {
+      "id": "conn-secret",
+      "min": 12,
+      "text": "Click Generate, then Copy, for the webhook secret. Under Assignees, paste the agent's Jira account id. Under Actors, the teammates who hand it tickets. Then limit it to the shop project."
+    },
+    {
+      "id": "conn-routes",
+      "min": 10,
+      "text": "Route jira issue updated to ticket assigned, since an assignment is an update. Route jira comment created to ticket commented, and leave jira issue sent not routed."
+    },
+    {
+      "id": "conn-quiet",
+      "min": 12,
+      "text": "Three more fields keep it quiet. Ignore the agent itself, so its own changes never fire. Only the assignee field counts as a change. And a comment must say at agent, or carry the agent's id."
+    },
+    {
+      "id": "conn-url",
+      "min": 12,
+      "text": "Click Create Registration, and copy the payload URL. It is shown only once. A Jira admin adds it as a webhook, with the same secret, for issue updated and comment created."
+    },
+    {
+      "id": "fork-pain",
+      "min": 7,
+      "text": "Two tickets in one checkout keep switching each other's branch."
+    },
+    {
+      "id": "fork-task",
+      "min": 10,
+      "text": "Sam assigns shop four twelve to the agent. Jira calls the hook, and a task named after the ticket lands in app at once."
+    },
+    {
+      "id": "fork-payload",
+      "min": 9,
+      "text": "It says who assigned it, links the ticket, and shows what changed: the assignee, from nobody to Agent."
+    },
+    {
+      "id": "fork-spin",
+      "min": 9,
+      "text": "Priya assigns shop four fifteen a minute later. Hover over shop four twelve, and click the bolt, Spin up in a fork."
+    },
+    {
+      "id": "fork-pop",
+      "min": 11,
+      "text": "The fork is named after the ticket, on your machine, dev laptop. Click Spin up. It forks app, moves the task in, and starts an agent there."
+    },
+    {
+      "id": "fork-two",
+      "min": 11,
+      "text": "Do the same for shop four fifteen. Each fork has its own git worktree and its own branch, so both tickets run side by side."
+    },
+    {
+      "id": "pr-pain",
+      "min": 7,
+      "text": "An agent that changes Jira on its own is a surprise nobody wants."
+    },
+    {
+      "id": "pr-work",
+      "min": 10,
+      "text": "In the fork for shop four twelve, the agent renames the button, updates the test, runs npm test, and commits on its branch."
+    },
+    {
+      "id": "pr-push",
+      "min": 9,
+      "text": "Pushing and opening the pull request wait for you. You read the command, and click Allow Once."
+    },
+    {
+      "id": "pr-ask",
+      "min": 10,
+      "text": "Then it asks to update the ticket, word for word: move it to In Review, and comment the pull request's link."
+    },
+    {
+      "id": "pr-allow",
+      "min": 6,
+      "text": "Allow Once again, and it runs."
+    },
+    {
+      "id": "pr-done",
+      "min": 10,
+      "text": "Pull request three eighteen is open, the ticket is In Review with the link, and the agent fires ticket P R opened."
+    },
+    {
+      "id": "pr-merge",
+      "min": 9,
+      "text": "That gives app a task marked Human: review and merge, with the pull request, the ticket and the fork."
+    },
+    {
+      "id": "fu-pain",
+      "min": 7,
+      "text": "Review comments on a ticket usually mean a new branch and a lost thread."
+    },
+    {
+      "id": "fu-task",
+      "min": 11,
+      "text": "Priya writes at Agent on the ticket: change the confirmation email subject too. A follow up task lands in app. The mention arrives as the agent's account id."
+    },
+    {
+      "id": "fu-move",
+      "min": 10,
+      "text": "Triggers land in app, not in the fork. So right click the task, choose Move Task, pick the ticket's fork, and click Move."
+    },
+    {
+      "id": "fu-done",
+      "min": 11,
+      "text": "Same fork, same branch, same pull request. The agent pushes one more commit to three eighteen, and answers Priya on the ticket, after your Allow Once."
+    },
+    {
+      "id": "end-pain",
+      "min": 6,
+      "text": "Last, check what came in, and clean up."
+    },
+    {
+      "id": "end-log",
+      "min": 11,
+      "text": "The registration lists every delivery: two assignments, the at agent comment, and a wrong secret, rejected. The agent's own changes fired nothing."
+    },
+    {
+      "id": "end-merge",
+      "min": 12,
+      "text": "Merge the pull request on GitHub. Then right click the fork, choose Merge into app, and tick Delete the fork's folder. The worktree goes, the branch stays."
+    },
+    {
+      "id": "recap",
+      "min": 11,
+      "text": "Assign a ticket, get a fork. Approve the push, get a pull request. Comment at agent, get the fix in the same branch."
+    },
+    {
+      "id": "cta",
+      "min": 9,
+      "text": "Which ticket in your backlog would you assign an agent first? Tell us in the comments. Agent R Q dot com."
+    }
+  ]
+}
