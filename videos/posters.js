@@ -52,6 +52,7 @@ export const POSTERS = [
   { slug: 'ai-code-review', kicker: 'AI CODE REVIEW', headline: ['Label it.', 'Agent reviews.'], sub: 'Ranked findings. You click post.', shot: 'run-card', crop: [660, 230, 740, 370], chip: 'nothing posts until you click', mascots: ['claude', 'codex', 'hermes'] },
   { slug: 'red-main-build', kicker: 'GITHUB CI + AI AGENTS', headline: ['Main is red.', 'Agent fixes.'], sub: 'Read the log, fix, PR on your yes.', shot: 'red-ask', crop: [660, 280, 740, 290], chip: 'you approve the PR', mascots: ['claude', 'codex', 'hermes'] },
   { slug: 'weekly-deps', kicker: 'SCHEDULED AI AGENT', headline: ['One PR a week.', 'Majors you pick.'], sub: 'Dependencies upgraded every Monday.', shot: 'maj-card', crop: [670, 236, 700, 390], chip: 'majors wait for your pick', mascots: ['claude', 'codex', 'hermes'] },
+  { slug: 'jira-ticket-pr', kicker: 'JIRA + AI AGENTS', headline: ['Assign it.', 'Get a PR back.'], sub: 'One fork per ticket. You approve.', shot: 'pr-ask', crop: [676, 322, 714, 242], chip: 'it asks before Jira changes', mascots: ['claude', 'codex', 'hermes'] },
 ];
 
 // The crop, at the shots' own 3x, as a data URI.

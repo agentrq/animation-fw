@@ -1,0 +1,362 @@
+{
+ "viewport": {
+  "width": 1440,
+  "height": 810
+ },
+ "scale": 3,
+ "shots": {
+  "asg-board": {
+   "file": "asg-board.webp",
+   "route": "/workspaces/0mqPKQl2juX",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "card": [305, 271.5, 319, 21.1],
+    "toast": [1014, 650, 404, 138]
+   }
+  },
+  "asg-task": {
+   "file": "asg-task.webp",
+   "route": "/workspaces/0mqPKQl2juX/tasks/0msIBVBY3KX",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "title": [311, 41, 450.8, 30],
+    "who": [676, 212.6, 712, 64.3],
+    "link": [676, 236, 278, 16],
+    "changed": [695.5, 312.6, 692.5, 21.4],
+    "links": [698, 471.8, 27, 15]
+   }
+  },
+  "end-menu": {
+   "file": "end-menu.webp",
+   "route": "/workspaces/0mqPKQl2juX",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "merge": [156, 336, 134, 16.5],
+    "fork": [82, 315, 122, 16]
+   }
+  },
+  "end-merge": {
+   "file": "end-merge.webp",
+   "route": "/workspaces/0mqPKQl2juX",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "dialog": [0, 0, 1440, 810],
+    "box": [585, 440.1, 326, 17.9],
+    "go": [835.5, 498.9, 87.5, 38]
+   }
+  },
+  "events": {
+   "file": "events.webp",
+   "route": "/events",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "asg": [354, 248.5, 892, 20],
+    "com": [354, 176.5, 892, 20],
+    "pr": [354, 320.5, 892, 20],
+    "newev": [1276, 41, 115, 32],
+    "hooks": [369.6, 113, 70.5, 34.5]
+   }
+  },
+  "fork-two": {
+   "file": "fork-two.webp",
+   "route": "/workspaces/0msIGdvwizl/tasks/0msIDF9vqy5",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "branch": [673, 250.5, 718, 21.4],
+    "files": [673, 279.1, 718, 67.6],
+    "test": [673, 353.8, 718, 21.4],
+    "f412": [24, 309, 208, 28],
+    "f415": [24, 339, 208, 28]
+   }
+  },
+  "fu-done": {
+   "file": "fu-done.webp",
+   "route": "/workspaces/0msIEndHHb3/tasks/0msJ1WfVSFR",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "picked": [673, 250.5, 718, 21.4],
+    "same": [692.5, 303.8, 698.5, 21.4],
+    "done": [673, 459.3, 718, 21.4],
+    "list": [289, 385.5, 136, 15]
+   }
+  },
+  "fu-menu": {
+   "file": "fu-menu.webp",
+   "route": "/workspaces/0mqPKQl2juX",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "move": [477, 383, 134, 16.5],
+    "row": [305, 359.6, 319, 21.1]
+   }
+  },
+  "fu-move": {
+   "file": "fu-move.webp",
+   "route": "/workspaces/0mqPKQl2juX",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "dialog": [0, 0, 1440, 810],
+    "fork": [585, 276.7, 317, 62.5],
+    "go": [840.6, 557.3, 82.4, 38]
+   }
+  },
+  "fu-task": {
+   "file": "fu-task.webp",
+   "route": "/workspaces/0mqPKQl2juX/tasks/0msJ1WfVSFR",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "title": [311, 41, 450.8, 30],
+    "who": [676, 212.6, 712, 64.3],
+    "comment": [676, 284, 712, 64.3]
+   }
+  },
+  "hook-filters": {
+   "file": "hook-filters.webp",
+   "route": "/events/hooks/new",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "ignore": [314, 371.5, 506, 42],
+    "fields": [314, 478, 506, 42],
+    "keywords": [314, 584.5, 506, 42],
+    "submit": [1177.1, 686, 192.9, 38]
+   }
+  },
+  "hook-form": {
+   "file": "hook-form.webp",
+   "route": "/events/hooks/new",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "name": [314, 122.5, 1052, 42],
+    "hook": [667.3, 233, 345.3, 112],
+    "secret": [314, 476.5, 506, 42],
+    "generate": [314, 526.5, 94.8, 38.5],
+    "assignees": [314, 629.5, 506, 42],
+    "actors": [314, 752, 506, 42],
+    "projects": [314, 858.5, 506, 42]
+   }
+  },
+  "hook-routes": {
+   "file": "hook-routes.webp",
+   "route": "/events/hooks/new",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "updated": [1110, 383.5, 256, 42],
+    "comment": [1110, 524, 256, 42],
+    "sent": [1110, 228.3, 256, 42],
+    "created": [1110, 310, 256, 42]
+   }
+  },
+  "hook-url": {
+   "file": "hook-url.webp",
+   "route": "/events/hooks/0mqPfWeOwL7",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "url": [306, 174, 802, 38],
+    "copy": [1116, 174, 106.8, 38],
+    "rotate": [1230.8, 174, 143.2, 38],
+    "once": [306, 220, 1068, 34],
+    "routes": [848, 304, 526, 282.5]
+   }
+  },
+  "log-list": {
+   "file": "log-list.webp",
+   "route": "/events/hooks/0mqPfWeOwL7",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "d0": [306, 596.5, 1068, 36],
+    "d1": [306, 644.5, 1068, 36],
+    "d2": [306, 692.5, 1068, 36],
+    "d3": [306, 740.5, 1068, 36],
+    "routes": [848, 227.5, 526, 282.5]
+   }
+  },
+  "pr-allowed": {
+   "file": "pr-allowed.webp",
+   "route": "/workspaces/0msIEndHHb3/tasks/0msIBVBY3KX",
+   "width": 4320,
+   "height": 2430,
+   "regions": {}
+  },
+  "pr-ask": {
+   "file": "pr-ask.webp",
+   "route": "/workspaces/0msIEndHHb3/tasks/0msIBVBY3KX",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "card": [0, 0, 1440, 810],
+    "cmd": [686, 444.1, 668, 56],
+    "allow": [686, 521.1, 100, 29],
+    "links": [698, 200.3, 27, 15],
+    "fork": [24, 309, 208, 28]
+   }
+  },
+  "pr-done": {
+   "file": "pr-done.webp",
+   "route": "/workspaces/0msIEndHHb3/tasks/0msIBVBY3KX",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "ready": [673, 448.7, 694, 21.4],
+    "pr": [692.5, 477.3, 674.5, 42.9],
+    "jira": [692.5, 523.4, 674.5, 42.9],
+    "fired": [673, 573.4, 694, 42.9],
+    "done": [289, 385.5, 136, 15]
+   }
+  },
+  "pr-merge": {
+   "file": "pr-merge.webp",
+   "route": "/workspaces/0mqPKQl2juX/tasks/0msIPtQTqyL",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "title": [311, 41, 450.8, 30],
+    "payload": [676, 212.6, 712, 85.8],
+    "human": [319, 243, 48.8, 19]
+   }
+  },
+  "pr-push": {
+   "file": "pr-push.webp",
+   "route": "/workspaces/0msIEndHHb3/tasks/0msIBVBY3KX",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "card": [0, 0, 1440, 810],
+    "cmd": [686, 444.2, 668, 56],
+    "allow": [686, 521.2, 100, 29],
+    "deny": [894, 521.2, 54, 29]
+   }
+  },
+  "pr-work": {
+   "file": "pr-work.webp",
+   "route": "/workspaces/0msIEndHHb3/tasks/0msIBVBY3KX",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "branch": [673, 250.5, 718, 21.4],
+    "files": [673, 279.1, 718, 67.6],
+    "test": [673, 353.8, 718, 21.4]
+   }
+  },
+  "spin-after": {
+   "file": "spin-after.webp",
+   "route": "/workspaces/0msIEndHHb3/tasks/0msIBVBY3KX",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "forks": [24, 309, 208, 28]
+   }
+  },
+  "spin-hover": {
+   "file": "spin-hover.webp",
+   "route": "/workspaces/0mqPKQl2juX",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "bolt": [511, 241.5, 22, 22],
+    "row412": [305, 271.5, 319, 21.1],
+    "row415": [305, 359.6, 319, 21.1]
+   }
+  },
+  "spin-pop": {
+   "file": "spin-pop.webp",
+   "route": "/workspaces/0mqPKQl2juX",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "pop": [530, 159.5, 380, 491],
+    "go": [547, 595.5, 91.7, 38],
+    "name": [547, 199.5, 340, 30.5],
+    "machine": [822, 541, 420, 16.5]
+   }
+  },
+  "trig-asg": {
+   "file": "trig-asg.webp",
+   "route": "/events/0mqPRAeYahR",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "ws": [310, 397.5, 518, 42],
+    "title": [852, 397.5, 518, 42],
+    "body": [311, 569, 1058, 156.5],
+    "form": [289, 292, 1102, 670]
+   }
+  },
+  "trig-asg-2": {
+   "file": "trig-asg-2.webp",
+   "route": "/events/0mqPRAeYahR",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "body": [311, 279, 1058, 274],
+    "who": [310, 602.5, 303, 103],
+    "yolo": [653, 602.5, 299, 103],
+    "emit": [992, 624.5, 378, 42],
+    "submit": [1233.8, 738.5, 136.2, 38]
+   }
+  },
+  "trig-com": {
+   "file": "trig-com.webp",
+   "route": "/events/0mqPRAgpNjx",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "ws": [310, 397.5, 518, 42],
+    "title": [852, 397.5, 518, 42],
+    "body": [311, 569, 1058, 156.5]
+   }
+  },
+  "trig-pr": {
+   "file": "trig-pr.webp",
+   "route": "/events/0mqPRATlpkz",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "title": [852, 169.5, 518, 42],
+    "body": [311, 341, 1058, 229],
+    "who": [310, 619.5, 236, 86.5],
+    "submit": [1233.8, 739, 136.2, 38]
+   }
+  },
+  "ws-general": {
+   "file": "ws-general.webp",
+   "route": "/workspaces/0mqPKQl2juX/settings",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "name": [546, 162, 185, 42],
+    "workdir": [755, 162, 603, 42],
+    "mission": [546, 339, 812, 182]
+   }
+  },
+  "ws-offline": {
+   "file": "ws-offline.webp",
+   "route": "/workspaces/0mqPKQl2juX",
+   "width": 4320,
+   "height": 2430,
+   "regions": {}
+  },
+  "ws-yolo": {
+   "file": "ws-yolo.webp",
+   "route": "/workspaces/0mqPKQl2juX/settings",
+   "width": 4320,
+   "height": 2430,
+   "regions": {
+    "yolo": [546, 507.9, 812, 92]
+   }
+  }
+ }
+}
