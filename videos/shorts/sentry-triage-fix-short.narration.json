@@ -1,0 +1,21 @@
+{
+  "captions": {
+    "Agent R Q": "AgentRQ",
+    "error triage": "error-triage",
+    "four F two": "4F2",
+    "gift card dot go": "giftcard.go"
+  },
+  "lines": [
+    { "id": "hook", "min": 7, "text": "At two in the morning, checkout starts to panic. By lunch, Sentry counts thirty seven events. Nobody has opened the issue." },
+    { "id": "promise", "min": 8, "text": "So hand that hour to an agent. New Sentry issues go to an agent that finds the frame. It opens the fix after your yes. Critical alerts come to you." },
+    { "id": "play", "min": 7, "text": "One trigger turns each new issue into a task, with the agent's playbook. Fetch the trace, find the frame, write a failing test." },
+    { "id": "task", "min": 6, "text": "A gift card code that doesn't exist panics checkout. Sentry calls the hook, and a task lands at once." },
+    { "id": "payload", "min": 5, "text": "It carries what Sentry sent: the culprit, thirty seven events and the link." },
+    { "id": "root", "min": 7, "text": "The agent pulls the latest event and finds the frame. Gift card dot go, line eighty eight." },
+    { "id": "test", "min": 6, "text": "Then it writes a test that fails like production. Proof first, then the fix." },
+    { "id": "ask", "min": 6, "text": "The fix passes. Now it asks to open the pull request, and shows the whole command." },
+    { "id": "allow", "min": 4, "text": "You read it, and click Allow Once." },
+    { "id": "pr", "min": 6, "text": "The pull request says Fixes four F two, so Sentry links it. The task is done." },
+    { "id": "cta", "min": 8, "text": "The agent does the hour of reading. You only say yes. Which Sentry issue would you hand an agent first? Tell us in the comments, and try it at Agent R Q dot com." }
+  ]
+}
