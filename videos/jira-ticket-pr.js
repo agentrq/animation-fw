@@ -67,7 +67,7 @@ function artHome(s, at) {
 }
 
 // Jira's webhook for every edit; only two matter.
-function artFlood(s, at) {
+export function artFlood(s, at) {
   const E = [['issue_updated: priority', C.dim], ['issue_updated: label', C.dim], ['issue_updated: assignee → Agent', GREEN], ['comment_created: "@agent ..."', GREEN], ['issue_updated: sprint', C.dim]];
   return g({},
     from(s, term(s, { x: ARTX, y: 50, w: 520, h: 160, title: 'JIRA WEBHOOK', color: C.text, lines: E }), at('conn-pain', 1.0)),
@@ -90,7 +90,7 @@ function artSurprise(s, at) {
 }
 
 // A review comment starts a new branch and loses the thread.
-function artThread(s, at) {
+export function artThread(s, at) {
   return g({},
     from(s, bubbleLine(s, { x: ARTX, y: 70, w: 470, text: 'Priya: can you also change the email subject?' }), at('fu-pain', 1.0)),
     from(s, tagChip(s, 'new branch?', { x: ARTX, y: 140, fill: C.blocked, color: C.text }), at('fu-pain', 4.0)),

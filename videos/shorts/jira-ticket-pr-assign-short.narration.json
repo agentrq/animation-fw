@@ -1,0 +1,21 @@
+{
+  "captions": {
+    "Agent R Q": "AgentRQ",
+    "shop four twelve": "SHOP-412",
+    "three eighteen": "318"
+  },
+  "lines": [
+    { "id": "hook", "min": 8, "text": "Every sprint has small tickets. Rename a button, add an optional field. Half an hour each, and they sit in To Do for a week." },
+    { "id": "promise", "min": 8, "text": "So assign them to an agent, in Jira, the way you would assign a person. Each one comes back as a pull request." },
+    { "id": "fork-task", "min": 7, "text": "Sam assigns shop four twelve to the agent. Jira calls the hook, and a task named after the ticket lands at once." },
+    { "id": "fork-payload", "min": 7, "text": "It says who assigned it and links the ticket. What changed? The assignee, from nobody to Agent." },
+    { "id": "fork-spin", "min": 5, "text": "Hover over the task, and click the bolt: Spin up in a fork." },
+    { "id": "fork-pop", "min": 7, "text": "The fork is named after the ticket, on your machine. Click Spin up, and an agent starts in it." },
+    { "id": "fork-two", "min": 7, "text": "Each ticket gets its own fork, with its own git worktree and branch. Two tickets run side by side." },
+    { "id": "pr-work", "min": 7, "text": "The agent renames the button and updates the test. It runs npm test, and commits on its branch." },
+    { "id": "pr-push", "min": 6, "text": "Pushing waits for you. Read the command, and click Allow Once." },
+    { "id": "pr-ask", "min": 6, "text": "Then it asks to move the ticket to In Review. And to comment the link, word for word." },
+    { "id": "pr-done", "min": 6, "text": "Pull request three eighteen is open, and the ticket is In Review, with the link." },
+    { "id": "cta", "min": 9, "text": "Assign a ticket, get a fork and a pull request. Which ticket would you hand an agent first? Tell us in the comments, and try it at Agent R Q dot com." }
+  ]
+}
