@@ -1,0 +1,20 @@
+{
+  "captions": {
+    "Agent R Q": "AgentRQ",
+    "deps weekly": "deps/weekly",
+    "Two hundred and fourteen": "214"
+  },
+  "lines": [
+    { "id": "hook", "min": 8, "text": "Monday morning. Thirty dependency pull requests, one per package. Each one conflicts with the others. Nobody merges them." },
+    { "id": "promise", "min": 8, "text": "So make it one pull request a week. An agent upgrades everything on one branch. It runs the tests, and asks you first." },
+    { "id": "task-body", "min": 7, "text": "Write the playbook once, as a task. Branch from main, and run npm outdated. Upgrade every patch and minor version." },
+    { "id": "task-body2", "min": 7, "text": "Run the tests and the build. Then open one pull request, and put the majors on a card." },
+    { "id": "task-sched", "min": 7, "text": "Click the calendar button. Choose Repeated, then Weekly, at nine in the morning, your time." },
+    { "id": "run-skip", "min": 8, "text": "Each Monday's run is a task of its own. Is last week's still open? Then that week is skipped. Runs never pile up." },
+    { "id": "run-tests", "min": 8, "text": "Today at nine, the agent upgraded eleven packages. All on one branch, deps weekly. Two hundred and fourteen tests pass, and the build is clean." },
+    { "id": "pr-ask", "min": 6, "text": "Then it asks to open the pull request, and shows you the exact command." },
+    { "id": "pr-allow", "min": 4, "text": "You read it, and click Allow Once." },
+    { "id": "pr-open", "min": 6, "text": "One pull request for the week, with eleven packages. Patch and minor only." },
+    { "id": "cta", "min": 9, "text": "One schedule, one tested pull request a week. Which dependency would you never let an agent upgrade? Tell us in the comments, and try it at Agent R Q dot com." }
+  ]
+}
