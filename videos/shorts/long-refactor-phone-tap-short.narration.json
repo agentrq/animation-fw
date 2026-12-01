@@ -1,0 +1,18 @@
+{
+  "captions": {
+    "Agent R Q": "AgentRQ"
+  },
+  "lines": [
+    { "id": "hook", "min": 8, "text": "Minute forty of a long migration. The agent asks to push, and you are in a meeting. So it waits, for an hour." },
+    { "id": "promise", "min": 5, "text": "Move the work to a dev box, and the questions to your phone." },
+    { "id": "box-online", "min": 8, "text": "Enroll a dev box under Machines. devbox comes online, with its CPU and memory. It stays on when your laptop closes." },
+    { "id": "box-start", "min": 7, "text": "In the shop workspace, start Claude Code and pick devbox. Opus, high effort, then Start an agent." },
+    { "id": "rule-ask", "min": 6, "text": "The first go build asks for a yes. Click Always Allow." },
+    { "id": "rule-list", "min": 6, "text": "Now every go command runs on its own. Only the risky ones still ask." },
+    { "id": "phone-push", "min": 7, "text": "On your phone, open Agent R Q. In shop's Notifications, tap Enable Push." },
+    { "id": "phone-ask", "min": 7, "text": "Batch one passes its tests, and the agent asks to push. The task turns yellow, and your phone buzzes." },
+    { "id": "phone-card", "min": 7, "text": "Tap it. The card says why it asks, and shows the exact command: git push." },
+    { "id": "phone-allow", "min": 7, "text": "Tap Allow Once. The push runs, and the agent carries on. Deny means it doesn't run." },
+    { "id": "cta", "min": 8, "text": "A long job, and a few taps from wherever you are. What would you run while you are away? Tell us in the comments." }
+  ]
+}

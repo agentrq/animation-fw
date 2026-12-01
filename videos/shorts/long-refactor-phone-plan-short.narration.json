@@ -1,0 +1,19 @@
+{
+  "captions": {
+    "Panno": "Pano",
+    "v one's": "v1's"
+  },
+  "lines": [
+    { "id": "hook", "min": 8, "text": "A six hour migration in one prompt. By hour three it has drifted, and you can't tell how far it got." },
+    { "id": "promise", "min": 6, "text": "Split it into batches in a Panno doc. Each batch is a task, and the plan ticks itself." },
+    { "id": "plan-doc", "min": 7, "text": "Write the plan as a doc. First the rules for every batch, then six batches as a checklist." },
+    { "id": "plan-assign", "min": 7, "text": "Hover a batch, open its menu, and pick Assign to, shop. The item becomes a task in shop." },
+    { "id": "plan-read", "min": 6, "text": "Each task names the doc, so the agent reads the rules before every batch." },
+    { "id": "steer-card", "min": 7, "text": "Open batch two. One progress card, updated in place. It shows what is done, what is running, and the tests." },
+    { "id": "steer-reply", "min": 6, "text": "Halfway through, you remember a rule. Reply: old invoices keep v one's rounding." },
+    { "id": "steer-ack", "min": 8, "text": "The agent answers mid batch. It keeps the old rounding and adds a test. Then it redoes the two files it already moved." },
+    { "id": "done-mid", "min": 7, "text": "Open the plan. Three of six, counted for you. Each box ticked itself when its task completed." },
+    { "id": "done-all", "min": 5, "text": "Six of six, every task done. The review is yours." },
+    { "id": "cta", "min": 7, "text": "What job would you split into batches for an agent? Tell us in the comments." }
+  ]
+}
