@@ -1,0 +1,18 @@
+{
+  "captions": {
+    "Agent R Q": "AgentRQ",
+    "plan ready": "plan_ready"
+  },
+  "lines": [
+    { "id": "hook", "min": 7, "text": "Three tasks for one agent run one after another. The model, then the redeem step, then the checkout field. There goes your afternoon." },
+    { "id": "promise", "min": 6, "text": "So split the work. A planner plans. Three builders work at the same time, each in its own worktree." },
+    { "id": "sup-ask", "min": 7, "text": "Ask the supervisor for the team, in plain words. A planner splits the work, and builders build in parallel. A reviewer checks every change." },
+    { "id": "sup-card", "min": 7, "text": "It wires the team with its own tools. One workspace per role, and one event for every handoff. Then it reports back on a card." },
+    { "id": "fan-ask", "min": 6, "text": "Now ask the planner for the feature. Plan gift cards for checkout: buy a card, and redeem it when you pay." },
+    { "id": "fan-event", "min": 7, "text": "It reads the code and fires plan ready three times. Three builder tasks appear: the field, the redeem step and the model." },
+    { "id": "fan-spin", "min": 8, "text": "In builder, hover a task and click the bolt. Spin up forks builder and moves the task in. It starts an agent on your machine." },
+    { "id": "fan-forks", "min": 7, "text": "Three forks now sit under builder. Each has its own worktree and its own branch. No two agents share a folder." },
+    { "id": "fan-work", "min": 5, "text": "The model builder is already on its branch. The other two work beside it." },
+    { "id": "cta", "min": 8, "text": "Three tasks, one afternoon, no clashes. What would you build in parallel? Tell us in the comments, and try it at Agent R Q dot com." }
+  ]
+}
