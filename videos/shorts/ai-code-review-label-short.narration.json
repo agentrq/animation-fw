@@ -1,0 +1,72 @@
+{
+ "captions": {
+  "Agent R Q": "AgentRQ",
+  "pr dot labeled": "pr.labeled",
+  "two forty five": "#245",
+  "two forty eight": "#248",
+  "t dot Parallel": "t.Parallel()",
+  "review exceptions dot md": "review-exceptions.md"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "min": 7,
+   "text": "Your pull request waits a day for its first review. And half of it is things a machine could have caught."
+  },
+  {
+   "id": "promise",
+   "min": 6,
+   "text": "So add one label instead. An agent checks it out, runs the tests and ranks what it finds."
+  },
+  {
+   "id": "gh-label",
+   "min": 6,
+   "text": "Connect GitHub once. Only the agent-review label fires a task. Other labels stay quiet."
+  },
+  {
+   "id": "gh-route",
+   "min": 5,
+   "text": "Route pr dot labeled to one event, and create it."
+  },
+  {
+   "id": "run-label",
+   "min": 6,
+   "text": "Priya labels pull request two forty five. A task lands in reviewer at once."
+  },
+  {
+   "id": "run-payload",
+   "min": 6,
+   "text": "It holds what GitHub sent: the author, the label, the branches and the link."
+  },
+  {
+   "id": "run-card",
+   "min": 6,
+   "text": "Minutes later, the agent replies with a card. Three findings, ranked. And the tests pass."
+  },
+  {
+   "id": "run-critical",
+   "min": 7,
+   "text": "The critical one. The balance check and the debit aren't in one transaction. Two checkouts at once can spend the same fifty dollars."
+  },
+  {
+   "id": "run-post",
+   "min": 5,
+   "text": "Nothing is on GitHub yet. Click Post review."
+  },
+  {
+   "id": "run-perm",
+   "min": 6,
+   "text": "The agent shows you the exact command, and asks first. Click Allow Once."
+  },
+  {
+   "id": "run-done",
+   "min": 5,
+   "text": "The review is posted, with each finding on its own line."
+  },
+  {
+   "id": "cta",
+   "min": 8,
+   "text": "A first review in minutes, posted when you say so. What should your review agent check first? Tell us in the comments, and try it at Agent R Q dot com."
+  }
+ ]
+}

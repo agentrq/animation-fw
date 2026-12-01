@@ -54,7 +54,7 @@ export function artFlow(s, at) {
 }
 
 // Three reviewers, three different checklists.
-function artReviewers(s, at) {
+export function artReviewers(s, at) {
   const SAY = ['naming, please', 'where is the test?', 'is this safe?'];
   return g({},
     ...SAY.map((t, i) => from(s, bubbleLine(s, { x: ARTX + i * 60, y: 70 + i * 50, w: 250, text: t }), at('skill-pain', 1.0 + i * 0.6))),
@@ -88,7 +88,7 @@ function artClock(s, at) {
 }
 
 // The same wrong comment, again and again.
-function artRepeat(s, at) {
+export function artRepeat(s, at) {
   return g({},
     ...[0, 1, 2].map((i) => from(s, bubbleLine(s, { x: ARTX + i * 40, y: 70 + i * 46, w: 300, text: `#24${i + 1}: add t.Parallel()` }), at('mem-pain', 1.6 + i * 0.7))),
     from(s, tagChip(s, 'muted', { x: ARTX + 260, y: 230, fill: C.blocked, color: C.text }), at('mem-pain', 5.2)),

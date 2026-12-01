@@ -1,0 +1,72 @@
+{
+ "captions": {
+  "Agent R Q": "AgentRQ",
+  "pr dot labeled": "pr.labeled",
+  "two forty five": "#245",
+  "two forty eight": "#248",
+  "t dot Parallel": "t.Parallel()",
+  "review exceptions dot md": "review-exceptions.md"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "min": 7,
+   "text": "Your review bot flags the same thing on every pull request. You said no three times. It never listens."
+  },
+  {
+   "id": "promise",
+   "min": 6,
+   "text": "So give the agent a playbook it loads every time. And a memory it keeps."
+  },
+  {
+   "id": "skill-ask",
+   "min": 6,
+   "text": "Start by asking the agent. Save this playbook as the skill code-review."
+  },
+  {
+   "id": "skill-saved",
+   "min": 6,
+   "text": "It saves the skill in your account, and turns it on for reviewer."
+  },
+  {
+   "id": "skill-steps",
+   "min": 7,
+   "text": "Every review follows it. Load memory first, check out, run the tests, and rank each finding."
+  },
+  {
+   "id": "mem-card",
+   "min": 6,
+   "text": "On pull request two forty five, the minor finding is about the new tests. They don't call t dot Parallel."
+  },
+  {
+   "id": "mem-reply",
+   "min": 7,
+   "text": "Priya disagrees. The tests share one Postgres database, so parallel tests are flaky. She replies in the task."
+  },
+  {
+   "id": "mem-saved",
+   "min": 6,
+   "text": "The agent saves the rule to memory, as review exceptions dot md."
+  },
+  {
+   "id": "mem-tab",
+   "min": 6,
+   "text": "Open Settings, then Memories, to read it. The rule, why, and who said it."
+  },
+  {
+   "id": "mem-next",
+   "min": 6,
+   "text": "Then Lee labels pull request two forty eight. One finding, and it's real."
+  },
+  {
+   "id": "mem-left",
+   "min": 6,
+   "text": "And one line says what it left out, and which memory said so."
+  },
+  {
+   "id": "cta",
+   "min": 8,
+   "text": "Tell it once, and every review remembers. What would you teach your reviewer first? Tell us in the comments, and try it at Agent R Q dot com."
+  }
+ ]
+}
