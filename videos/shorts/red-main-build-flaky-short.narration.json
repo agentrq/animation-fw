@@ -1,0 +1,21 @@
+{
+  "captions": {
+    "Agent R Q": "AgentRQ",
+    "C I fixer": "ci-fixer",
+    "C I": "CI",
+    "E two E": "E2E"
+  },
+  "lines": [
+    { "id": "hook", "min": 7, "text": "The checkout test times out on main. Somebody opens a fix branch for a bug that is not there." },
+    { "id": "promise", "min": 8, "text": "So let an agent triage the red run. It tells flaky from real. It closes the loop when main is green, and keeps every run on record." },
+    { "id": "steps", "min": 8, "text": "The trigger's instructions are its playbook. Read the failing log, then decide: flaky or real." },
+    { "id": "branch", "min": 5, "text": "Only a real failure gets a new branch, never main." },
+    { "id": "task", "min": 8, "text": "Later, the E two E workflow times out on main. A timeout counts as a failure, so C I fixer gets a task." },
+    { "id": "log", "min": 6, "text": "The agent reads the log first. The wait for Order confirmed ran out." },
+    { "id": "why", "min": 9, "text": "Then it says why it is flaky. The same commit passed this spec yesterday. It passes five of five locally. The wait was on a slow payment sandbox." },
+    { "id": "rerun", "min": 6, "text": "So no fix branch. It re-runs the failed job and links the new attempt." },
+    { "id": "green", "min": 7, "text": "When a real fix merges, C I passes on main. The agent closes that fix task itself." },
+    { "id": "record", "min": 7, "text": "The hook keeps every request GitHub sent. Each red run on main made one task." },
+    { "id": "cta", "min": 9, "text": "Flaky gets a re-run, and real gets a fix. Which flaky test haunts your main? Tell us in the comments, and try it at Agent R Q dot com." }
+  ]
+}

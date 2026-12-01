@@ -1,0 +1,21 @@
+{
+  "captions": {
+    "Agent R Q": "AgentRQ",
+    "C I fixer": "ci-fixer",
+    "C I": "CI",
+    "nine F two": "9f2c4e1"
+  },
+  "lines": [
+    { "id": "hook", "min": 7, "text": "Main goes red at six. The person who merged has gone home. Every pull request waits until morning." },
+    { "id": "promise", "min": 7, "text": "So give that first hour to an agent. It reads the log and writes the fix. Nothing ships until you say yes." },
+    { "id": "task", "min": 7, "text": "When the run fails, GitHub calls a hook. A task lands in the C I fixer workspace at once." },
+    { "id": "diag", "min": 7, "text": "The agent reads the failing log before it touches any code. Two coupon tests are a cent off." },
+    { "id": "broke", "min": 6, "text": "Commit nine F two broke it, and it fails locally too. So it is real, not flaky." },
+    { "id": "fix", "min": 6, "text": "It fixes it on a branch. It adds a test, so the bug cannot come back silently." },
+    { "id": "pass", "min": 6, "text": "The job's command passes. The push and the pull request both wait for your OK." },
+    { "id": "ask", "min": 7, "text": "Here is the exact command it wants to run. You read it, and click Allow Once." },
+    { "id": "pr", "min": 7, "text": "The pull request opens, with Lee as the reviewer. The task stays open until main is green." },
+    { "id": "green", "min": 7, "text": "After the merge, C I passes on main. The agent closes the task itself." },
+    { "id": "cta", "min": 9, "text": "The agent does the first hour, and you only approve. Which red build would you hand an agent first? Tell us in the comments, and try it at Agent R Q dot com." }
+  ]
+}
