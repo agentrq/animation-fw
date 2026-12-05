@@ -1,0 +1,98 @@
+{
+  "captions": {
+    "name it dependabot alert": "name it dependabot_alert",
+    "dependabot dot alert": "dependabot.alert",
+    "storefront API": "storefront-api",
+    "application JSON": "application/json",
+    "four seventeen twenty one": "4.17.21",
+    "two hundred fourteen": "214",
+    "admin UI": "admin-ui"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "min": 7,
+      "text": "Dependabot found a hole in lodash. The alert sits in the Security tab until someone has an hour to spare."
+    },
+    {
+      "id": "promise",
+      "min": 9,
+      "text": "Agent R Q's GitHub hook now hears Dependabot. Each new alert becomes a task, and your agent opens the fix pull request. Four steps."
+    },
+    {
+      "id": "ev-new",
+      "min": 6,
+      "text": "Step one. Open Events, click New event, name it dependabot alert, and click Create event."
+    },
+    {
+      "id": "ev-trigger",
+      "min": 8,
+      "text": "Step two. On its Triggers tab, add a trigger for storefront API, where the agent works. Click Event subject, so each task is named after its alert."
+    },
+    {
+      "id": "ev-body",
+      "min": 7,
+      "text": "Tell the agent to upgrade to the patched version, run the tests and open a pull request. Then click Event payload to add the alert."
+    },
+    {
+      "id": "ev-yolo",
+      "min": 6,
+      "text": "Leave the agent on it, with YOLO mode off, so it asks you before it pushes. Click Create trigger."
+    },
+    {
+      "id": "reg-new",
+      "min": 7,
+      "text": "Step three. In Events, open Hooks, and click New registration. Name it, pick the github hook, then Generate and Copy the webhook secret."
+    },
+    {
+      "id": "reg-route",
+      "min": 7,
+      "text": "Under Repositories, type your repository. Route dependabot dot alert to your event, and click Create registration."
+    },
+    {
+      "id": "reg-url",
+      "min": 5,
+      "text": "Now copy the payload URL, token included. It is shown only once."
+    },
+    {
+      "id": "gh-form",
+      "min": 8,
+      "text": "Step four, in GitHub: Settings, Webhooks, Add webhook. Paste the URL, set the content type to application JSON, and paste the secret."
+    },
+    {
+      "id": "gh-events",
+      "min": 6,
+      "text": "Choose Let me select individual events, tick Dependabot alerts, and add the webhook."
+    },
+    {
+      "id": "try-board",
+      "min": 7,
+      "text": "Now Dependabot opens alert number seven, command injection in lodash. A task with that name lands in storefront API."
+    },
+    {
+      "id": "try-task",
+      "min": 7,
+      "text": "Its instructions are yours, then the alert: severity, package, vulnerable range, patched version, advisory and link."
+    },
+    {
+      "id": "try-reply",
+      "min": 7,
+      "text": "The agent picks it up. lodash comes in through the admin UI lockfile, so it bumps it to four seventeen twenty one."
+    },
+    {
+      "id": "try-pr",
+      "min": 7,
+      "text": "All two hundred fourteen tests pass, and it replies with the pull request. The Links panel puts it next to the alert."
+    },
+    {
+      "id": "runs",
+      "min": 8,
+      "text": "On the registration's Runs tab, each alert that fired shows as Published. A fixed or dismissed alert leaves no row."
+    },
+    {
+      "id": "cta",
+      "min": 8,
+      "text": "Review one pull request, not every alert. Which alert would you hand your agent first? Tell us in the comments. Agent R Q dot com."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "captions": {
+    "dependabot dot alert": "dependabot.alert",
+    "two hundred fourteen": "214"
+  },
+  "lines": [
+    { "id": "hook", "min": 5, "text": "Dependabot found a hole in lodash. The alert just sits there." },
+    { "id": "promise", "min": 5, "text": "Now Agent R Q's GitHub hook hears Dependabot. Each alert becomes a fix." },
+    { "id": "setup", "min": 6, "text": "Route dependabot dot alert to an event. Its trigger files the task." },
+    { "id": "github", "min": 5, "text": "In GitHub, add the webhook and tick Dependabot alerts." },
+    { "id": "task", "min": 6, "text": "Alert seven lands as a task. The package, the range and the fix." },
+    { "id": "agent", "min": 6, "text": "The agent bumps lodash and runs all two hundred fourteen tests." },
+    { "id": "pr", "min": 5, "text": "Then it replies with the pull request." },
+    { "id": "cta", "min": 7, "text": "Review one pull request, not every alert. Which alert would you hand off first? Tell us in the comments." }
+  ]
+}
